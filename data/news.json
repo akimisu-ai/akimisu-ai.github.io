@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "역대 최대 3차 ESS 정부 입찰서 삼성SDI 63%·SK온 37% 수주",
-      "url": "https://n.news.naver.com/mnews/article/001/0016467119"
+      "title": "SK, K-AI 얼라이언스 100개사·기업가치 100조로 키운다",
+      "url": "https://n.news.naver.com/mnews/article/050/0000113905"
+    },
+    {
+      "title": "DL그룹 회장, 실적 부진 부서직원 수백명 한밤 호출 '물의'(종합)",
+      "url": "https://n.news.naver.com/mnews/article/001/0016468803"
+    },
+    {
+      "title": "CJ올리브영, 올리브영상 발표…38개 부문·158개 상품 선정",
+      "url": "https://n.news.naver.com/mnews/article/001/0016469079"
+    },
+    {
+      "title": "지구 883바퀴 달렸다…현대차그룹, 美 사막서 쌓은 3540만㎞ 시험 기록",
+      "url": "https://n.news.naver.com/mnews/article/029/0003061656"
+    },
+    {
+      "title": "주식 투자자 10명 중 7명 ‘손실권’…석 달 새 29%P 급증",
+      "url": "https://n.news.naver.com/mnews/article/005/0001887972"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/449/0000368874"
+      "url": "https://n.news.naver.com/mnews/article/052/0002439463"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/052/0002438734"
+      "title": "트럼프 일가 코인 ‘WLFI’ 하룻밤 새 반토막…고점 대비 95% 폭락",
+      "url": "https://n.news.naver.com/mnews/article/016/0002729893"
     },
     {
-      "title": "장재훈 현대차 부회장 \"중국과 원가 30% 차이…3년내 격차 줄일것\"",
-      "url": "https://n.news.naver.com/mnews/article/018/0006416654"
+      "title": "\"중국발 직구 물량 3분 만에 통관\"…CJ대한통운, 아시아 물류 허브 꿈꾼다",
+      "url": "https://n.news.naver.com/mnews/article/277/0005849159"
     },
     {
-      "title": "국민연금 9월 말 수익률 13.28%…기금규모 1664조 원 [시그널]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004687048"
+      "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770276"
     },
     {
-      "title": "홍지선 국토부 장관 “부전~마산 복선전철, 내년 4월 부분 개통 총력”",
-      "url": "https://n.news.naver.com/mnews/article/119/0003160415"
-    },
-    {
-      "title": "은행 절반이 ‘최우수’…지역재투자 평가, 상대평가로 바꾼다",
-      "url": "https://n.news.naver.com/mnews/article/366/0001207805"
-    },
-    {
-      "title": "주식으로 100억원 번 95년생 투자 과정 공개…\"사실상 '이것'만 계속 거래\"",
-      "url": "https://n.news.naver.com/mnews/article/277/0005849019"
-    },
-    {
-      "title": "\"7만전자? 아니, 삼성 4만원 간다\"는 전문가…서늘한 전망, 이유는",
-      "url": "https://n.news.naver.com/mnews/article/088/0001042800"
-    },
-    {
-      "title": "샌디스크 16%↑…메모리주, '이익절벽' 우려 속 주간 반등",
-      "url": "https://n.news.naver.com/mnews/article/001/0016468562"
+      "title": "이랜드월드, 공정위·중기부 표창…\"상생협력 확대\"",
+      "url": "https://n.news.naver.com/mnews/article/018/0006416996"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": 2.31
     },
     "usdkrw": {
-      "value": 1343.53,
-      "change": 0.56,
-      "change_pct": 0.04
+      "value": 1333.9,
+      "change": -9.63,
+      "change_pct": -0.72
     }
   },
   "gold": {
-    "price_usd": 3668.5,
-    "price_krw": 4928739,
-    "change": 132.7,
-    "change_pct": 3.75
+    "price_usd": 3639.6,
+    "price_krw": 4854862,
+    "change": 103.8,
+    "change_pct": 2.94
   },
-  "updated": "2026-11-28 12:07",
+  "updated": "2026-11-29 10:54",
   "error": null
 }
