@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "SK, K-AI 얼라이언스 100개사·기업가치 100조로 키운다",
-      "url": "https://n.news.naver.com/mnews/article/050/0000113905"
+      "title": "외국인 소유 주택 11만가구 넘었다…중국인은 부천, 미국인은 강남",
+      "url": "https://n.news.naver.com/mnews/article/014/0005611556"
     },
     {
-      "title": "DL그룹 회장, 실적 부진 부서직원 수백명 한밤 호출 '물의'(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016468803"
+      "title": "[속보] 한국거래소 상장공시시스템에 악성코드…138명 정보 유출",
+      "url": "https://n.news.naver.com/mnews/article/025/0003568836"
     },
     {
-      "title": "CJ올리브영, 올리브영상 발표…38개 부문·158개 상품 선정",
-      "url": "https://n.news.naver.com/mnews/article/001/0016469079"
+      "title": "DL그룹 회장, 설계실 직원 수백 명 한밤 호출…‘갑질 논란’",
+      "url": "https://n.news.naver.com/mnews/article/056/0012303574"
     },
     {
-      "title": "지구 883바퀴 달렸다…현대차그룹, 美 사막서 쌓은 3540만㎞ 시험 기록",
-      "url": "https://n.news.naver.com/mnews/article/029/0003061656"
+      "title": "증안펀드 규모 확충 힘실은 李… \"그 정도로 효과 있을지 모르겠다\"",
+      "url": "https://n.news.naver.com/mnews/article/009/0005770588"
     },
     {
-      "title": "주식 투자자 10명 중 7명 ‘손실권’…석 달 새 29%P 급증",
-      "url": "https://n.news.naver.com/mnews/article/005/0001887972"
+      "title": "셀트리온, 중국에 오픈이노베이션 센터…한중일서 신약 발굴",
+      "url": "https://n.news.naver.com/mnews/article/001/0016470490"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/052/0002439463"
+      "title": "현대차, 전북대병원과 새만금 의료 지원 맞손…피지컬 AI 연구도",
+      "url": "https://n.news.naver.com/mnews/article/001/0016470629"
     },
     {
-      "title": "트럼프 일가 코인 ‘WLFI’ 하룻밤 새 반토막…고점 대비 95% 폭락",
-      "url": "https://n.news.naver.com/mnews/article/016/0002729893"
+      "title": "코스피, 증안펀드 기대에 5000선 회복…SK하이닉스 7% 급등 [투자360]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002730188"
     },
     {
-      "title": "\"중국발 직구 물량 3분 만에 통관\"…CJ대한통운, 아시아 물류 허브 꿈꾼다",
-      "url": "https://n.news.naver.com/mnews/article/277/0005849159"
+      "title": "'2037년 65세 정년' 입법 초읽기…청년고용·양극화 해소 과제",
+      "url": "https://n.news.naver.com/mnews/article/001/0016469086"
     },
     {
-      "title": "“외국인만 224조원 판 코스피, 반토막인데 오르긴 할까요”…당국, 증안펀드 승부수",
-      "url": "https://n.news.naver.com/mnews/article/009/0005770276"
+      "title": "SSG닷컴서 분리되는 신세계몰…김홍극 3사 대표 겸직 체제 출범",
+      "url": "https://n.news.naver.com/mnews/article/421/0009316767"
     },
     {
-      "title": "이랜드월드, 공정위·중기부 표창…\"상생협력 확대\"",
-      "url": "https://n.news.naver.com/mnews/article/018/0006416996"
+      "title": "주담대 금리가 중소기업 대출 금리 뛰어넘어‥금리 역전폭 최대 수준",
+      "url": "https://n.news.naver.com/mnews/article/214/0001538864"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 4915.68,
-      "change": 204.47,
-      "change_pct": 4.34
+      "value": 5074.71,
+      "change": 159.03,
+      "change_pct": 3.24
     },
     "kosdaq": {
-      "value": 708.99,
-      "change": 53.28,
-      "change_pct": 8.13
+      "value": 729.56,
+      "change": 20.57,
+      "change_pct": 2.9
     },
     "nasdaq": {
       "value": 24129.5,
@@ -58,17 +58,17 @@
       "change_pct": 2.31
     },
     "usdkrw": {
-      "value": 1333.9,
-      "change": -9.63,
-      "change_pct": -0.72
+      "value": 1335.94,
+      "change": -7.59,
+      "change_pct": -0.56
     }
   },
   "gold": {
-    "price_usd": 3639.6,
-    "price_krw": 4854862,
-    "change": 103.8,
-    "change_pct": 2.94
+    "price_usd": 3691.3,
+    "price_krw": 4931355,
+    "change": 51.7,
+    "change_pct": 1.42
   },
-  "updated": "2026-11-29 10:54",
+  "updated": "2026-11-30 11:30",
   "error": null
 }
