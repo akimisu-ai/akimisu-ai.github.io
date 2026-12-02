@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "11월 수출 또 '역대 최대'…반도체 비중 50% 첫 돌파",
-      "url": "https://n.news.naver.com/mnews/article/015/0005360546"
+      "title": "상장사 임원서 PEF·가족까지…미공개 M&A 정보로 200억대 부당이득",
+      "url": "https://n.news.naver.com/mnews/article/011/0004688524"
     },
     {
-      "title": "NH증권, 해킹 공격에 고객 60명 정보 유출…주요 개인정보는 포함 안 돼",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053150"
+      "title": "[속보]외국인 6조원 쓸어 담았으나…코스피 5400선 안착 실패",
+      "url": "https://n.news.naver.com/mnews/article/018/0006419041"
     },
     {
-      "title": "보령, 김성진 CSO 부사장 승진…30대 인재 대거 전진 배치",
-      "url": "https://n.news.naver.com/mnews/article/629/0000557319"
+      "title": "1만원 안팎에 '맛·건강' 잡는다…CJ푸드빌 커먼이츠, 직장인 점심 공략",
+      "url": "https://n.news.naver.com/mnews/article/018/0006419064"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/215/0001274635"
+      "title": "안방 점유율 50% 무너진 국산 전기차…핵심부품까지 세액공제",
+      "url": "https://n.news.naver.com/mnews/article/018/0006418665"
     },
     {
-      "title": "한화생명서 개인정보 288명 유출… 보험업계 두 번째 해킹 사고",
-      "url": "https://n.news.naver.com/mnews/article/656/0000194153"
+      "title": "잠실르엘 48평 1주택자 고지서 공개…종부세 얼마인가 봤더니",
+      "url": "https://n.news.naver.com/mnews/article/057/0001980790"
     },
     {
-      "title": "석유 최고가격제 손실보전액 첫 확정...2분기 1조 674억",
-      "url": "https://n.news.naver.com/mnews/article/052/0002440717"
+      "title": "재경부는 점검 대상 넓히고, 한은은 넉달째 '수요압력'…엇갈린 물가 처방",
+      "url": "https://n.news.naver.com/mnews/article/031/0001080344"
     },
     {
-      "title": "기아, 11월 글로벌 판매 6% 증가…9개월 연속 성장세",
-      "url": "https://n.news.naver.com/mnews/article/018/0006418361"
+      "title": "韓 잠재성장률 2000년 이후 첫 반등… 2026~2028년 2.4% 추정",
+      "url": "https://n.news.naver.com/mnews/article/029/0003062380"
     },
     {
-      "title": "현대코퍼레이션 사장에 정두선… 범현대가 3세 경영 전면에 나서",
-      "url": "https://n.news.naver.com/mnews/article/021/0002836790"
+      "title": "금융위, ‘가두리 코인’ 시세조종 사건 수사기관 통보",
+      "url": "https://n.news.naver.com/mnews/article/119/0003162185"
     },
     {
-      "title": "강민석 IPARK현대산업개발 대표 “최고의 품질이 최고의 서비스”",
-      "url": "https://n.news.naver.com/mnews/article/366/0001208577"
+      "title": "\"5년마다 흐지부지 규제개혁,  AI로 악순환 끊어야\"",
+      "url": "https://n.news.naver.com/mnews/article/018/0006419173"
     },
     {
-      "title": "GC그룹, 2027년 정기 임원 인사…핵심 사업 경쟁력 강화",
-      "url": "https://n.news.naver.com/mnews/article/277/0005850010"
+      "title": "안덕수 국세청장 \"자본시장·부동산 탈세 엄단... 고액체납 끝까지 추적\"",
+      "url": "https://n.news.naver.com/mnews/article/047/0002538088"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5284.58,
-      "change": 63.41,
-      "change_pct": 1.21
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 731.72,
-      "change": -4.83,
-      "change_pct": -0.66
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 24479.21,
-      "change": 349.71,
-      "change_pct": 1.45
+      "value": 24610.6,
+      "change": -189.45,
+      "change_pct": -0.76
     },
     "usdkrw": {
-      "value": 1326.08,
-      "change": -5.39,
-      "change_pct": -0.4
+      "value": 1325.34,
+      "change": 1.36,
+      "change_pct": 0.1
     }
   },
   "gold": {
-    "price_usd": 3683.4,
-    "price_krw": 4884482,
-    "change": 17.6,
-    "change_pct": 0.48
+    "price_usd": 3669.5,
+    "price_krw": 4863335,
+    "change": 41.8,
+    "change_pct": 1.15
   },
-  "updated": "2026-12-01 18:45",
+  "updated": "2026-12-03 01:36",
   "error": null
 }
