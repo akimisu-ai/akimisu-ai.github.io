@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "'AI 해킹 우려'에 비트코인 5만 달러도 붕괴…2년 4개월 만",
-      "url": "https://n.news.naver.com/mnews/article/055/0001408243"
+      "title": "대기업·금융기관 뭉칫돈 유입…5대 은행 정기예금 7조원 늘어",
+      "url": "https://n.news.naver.com/mnews/article/009/0005773822"
     },
     {
-      "title": "국세청 선정 'K-술', 현대백화점에 선봬… 소비자 만난다",
-      "url": "https://n.news.naver.com/mnews/article/123/0002395517"
+      "title": "쿠팡, 경남 산청서 '온동네 케어' 개최…700여 명 진료",
+      "url": "https://n.news.naver.com/mnews/article/008/0005451234"
     },
     {
-      "title": "CJ, 제일제당 대표 교체 K-푸드 강화…신규임원 절반이 80년대생",
-      "url": "https://n.news.naver.com/mnews/article/016/0002732754"
+      "title": "애플·엔비디아 주식, 낮에도 산다고? [투자360]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002733007"
     },
     {
-      "title": "NH증권 2,859명 고객 정보 추가 유출…\"거래 가능 정보 없어\"",
-      "url": "https://n.news.naver.com/mnews/article/057/0001981234"
+      "title": "LG전자, 스페인서 현무암 가루 활용 CO₂ 흡수·토질 개선 성과 공개",
+      "url": "https://n.news.naver.com/mnews/article/421/0009328890"
     },
     {
-      "title": "쿠팡이츠, 한집배달비 사는 곳 따라 890~1490원 조정",
-      "url": "https://n.news.naver.com/mnews/article/016/0002732823"
+      "title": "G마켓 중소셀러 지원 ‘상생페스티벌’…누적 거래액 1.3조 돌파",
+      "url": "https://n.news.naver.com/mnews/article/011/0004689791"
     },
     {
-      "title": "삼성증권, 해킹 피해 1만3895명에 지원금 3만원·수수료 면제",
-      "url": "https://n.news.naver.com/mnews/article/654/0000215207"
+      "title": "11번가 외부 시스템 침입으로 7485명 개인정보 유출",
+      "url": "https://n.news.naver.com/mnews/article/374/0000547800"
     },
     {
-      "title": "“밀린 대금·재고만 25억”…홈플러스 납품中企의 절규",
-      "url": "https://n.news.naver.com/mnews/article/016/0002732611"
+      "title": "밀크티부터 쌍화차·생딸기까지…커피업계 '겨울 입맛' 공략[이번주 Eat템]",
+      "url": "https://n.news.naver.com/mnews/article/421/0009328343"
     },
     {
-      "title": "오픈AI, 경고등 들어왔다 \"4분기 매출, 내부 목표 20% 미달\" WSJ",
-      "url": "https://n.news.naver.com/mnews/article/374/0000547690"
+      "title": "‘베테랑 부장’ 노하우 AI에 심는다…신한금융, AX 컨퍼런스 개최",
+      "url": "https://n.news.naver.com/mnews/article/029/0003062910"
     },
     {
-      "title": "수출 1조달러 넘어 '함께 성장'으로…정부, 새 무역비전 제시",
-      "url": "https://n.news.naver.com/mnews/article/277/0005852010"
+      "title": "'리센느' 원이 도시락 100만개 돌파...\"편의점 빅4, 팬덤 소비 정조준\"",
+      "url": "https://n.news.naver.com/mnews/article/008/0005451244"
     },
     {
-      "title": "코스닥 이어 코스피도 급락… 매도 사이드카 발동",
-      "url": "https://n.news.naver.com/mnews/article/082/0001410427"
+      "title": "'코스피 불장'에 한국 부자 56% 수익 냈다…부동산은 3년 만에 감소",
+      "url": "https://n.news.naver.com/mnews/article/421/0009328841"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": -2.37
     },
     "usdkrw": {
-      "value": 1316.39,
-      "change": -9.19,
-      "change_pct": -0.69
+      "value": 1322.7,
+      "change": 6.31,
+      "change_pct": 0.48
     }
   },
   "gold": {
-    "price_usd": 3820.1,
-    "price_krw": 5028741,
-    "change": 49.2,
-    "change_pct": 1.3
+    "price_usd": 3783.3,
+    "price_krw": 5004170,
+    "change": 12.4,
+    "change_pct": 0.33
   },
-  "updated": "2026-12-05 11:47",
+  "updated": "2026-12-06 11:07",
   "error": null
 }
