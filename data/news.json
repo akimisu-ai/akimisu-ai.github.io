@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "대기업·금융기관 뭉칫돈 유입…5대 은행 정기예금 7조원 늘어",
-      "url": "https://n.news.naver.com/mnews/article/009/0005773822"
+      "title": "“환전 수수료 아끼고 라운지까지”…겨울 해외여행 카드 혜택 챙기기",
+      "url": "https://n.news.naver.com/mnews/article/029/0003062895"
     },
     {
-      "title": "쿠팡, 경남 산청서 '온동네 케어' 개최…700여 명 진료",
-      "url": "https://n.news.naver.com/mnews/article/008/0005451234"
+      "title": "강남3구 꺾였는데 금관구·서남권은 ‘꿋꿋’…서울 아파트 지역별 온도 차 뚜렷",
+      "url": "https://n.news.naver.com/mnews/article/009/0005774123"
     },
     {
-      "title": "애플·엔비디아 주식, 낮에도 산다고? [투자360]",
-      "url": "https://n.news.naver.com/mnews/article/016/0002733007"
+      "title": "전세계 공장 멈춘 LG엔솔…'초유의 사태' 24시간 비상 걸렸다",
+      "url": "https://n.news.naver.com/mnews/article/015/0005362695"
     },
     {
-      "title": "LG전자, 스페인서 현무암 가루 활용 CO₂ 흡수·토질 개선 성과 공개",
-      "url": "https://n.news.naver.com/mnews/article/421/0009328890"
+      "title": "현대ENG 복합방수공법, 건설신기술 지정…양생 6시간으로",
+      "url": "https://n.news.naver.com/mnews/article/014/0005615117"
     },
     {
-      "title": "G마켓 중소셀러 지원 ‘상생페스티벌’…누적 거래액 1.3조 돌파",
-      "url": "https://n.news.naver.com/mnews/article/011/0004689791"
+      "title": "비트코인 한 달 만에 반토막…'양자컴퓨터 공포'에 4만 달러 붕괴 위기",
+      "url": "https://n.news.naver.com/mnews/article/654/0000215268"
     },
     {
-      "title": "11번가 외부 시스템 침입으로 7485명 개인정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/374/0000547800"
+      "title": "대한상의, 직무교육 넘어 채용까지…'CAREER FAIR'서 기업 30여곳 현장 면접",
+      "url": "https://n.news.naver.com/mnews/article/277/0005852769"
     },
     {
-      "title": "밀크티부터 쌍화차·생딸기까지…커피업계 '겨울 입맛' 공략[이번주 Eat템]",
-      "url": "https://n.news.naver.com/mnews/article/421/0009328343"
+      "title": "CU, 내년 가맹점 상품 운영에 최대 828만원 지원",
+      "url": "https://n.news.naver.com/mnews/article/092/0002448499"
     },
     {
-      "title": "‘베테랑 부장’ 노하우 AI에 심는다…신한금융, AX 컨퍼런스 개최",
-      "url": "https://n.news.naver.com/mnews/article/029/0003062910"
+      "title": "지투지바이오, 삼성바이오에피스에 후속 기술이전…대사성질환 치료제 확대",
+      "url": "https://n.news.naver.com/mnews/article/014/0005615145"
     },
     {
-      "title": "'리센느' 원이 도시락 100만개 돌파...\"편의점 빅4, 팬덤 소비 정조준\"",
-      "url": "https://n.news.naver.com/mnews/article/008/0005451244"
+      "title": "금호타이어, 방산 모빌리티 진출…'아리온스멧'용 에어리스 타이어 공급",
+      "url": "https://n.news.naver.com/mnews/article/277/0005852680"
     },
     {
-      "title": "'코스피 불장'에 한국 부자 56% 수익 냈다…부동산은 3년 만에 감소",
-      "url": "https://n.news.naver.com/mnews/article/421/0009328841"
+      "title": "관세청, 고액·상습 체납자 258명 공개…개인 최고 농산물 무역업자 4499억원",
+      "url": "https://n.news.naver.com/mnews/article/018/0006421139"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5241.55,
-      "change": -276.72,
-      "change_pct": -5.01
+      "value": 5263.33,
+      "change": 21.78,
+      "change_pct": 0.42
     },
     "kosdaq": {
-      "value": 711.39,
-      "change": -44.74,
-      "change_pct": -5.92
+      "value": 714.5,
+      "change": 3.11,
+      "change_pct": 0.44
     },
     "nasdaq": {
       "value": 24186.78,
@@ -58,17 +58,17 @@
       "change_pct": -2.37
     },
     "usdkrw": {
-      "value": 1322.7,
-      "change": 6.31,
-      "change_pct": 0.48
+      "value": 1315.58,
+      "change": -0.81,
+      "change_pct": -0.06
     }
   },
   "gold": {
-    "price_usd": 3783.3,
-    "price_krw": 5004170,
-    "change": 12.4,
-    "change_pct": 0.33
+    "price_usd": 3794.3,
+    "price_krw": 4991705,
+    "change": 11.0,
+    "change_pct": 0.29
   },
-  "updated": "2026-12-06 11:07",
+  "updated": "2026-12-07 11:19",
   "error": null
 }
