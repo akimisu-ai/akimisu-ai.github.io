@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "“환전 수수료 아끼고 라운지까지”…겨울 해외여행 카드 혜택 챙기기",
-      "url": "https://n.news.naver.com/mnews/article/029/0003062895"
+      "title": "10월 경상수지 503.6억 달러 '역대 2위'…\"연간 5000억 달러 달성 가능\"(종합)",
+      "url": "https://n.news.naver.com/mnews/article/003/0014369300"
     },
     {
-      "title": "강남3구 꺾였는데 금관구·서남권은 ‘꿋꿋’…서울 아파트 지역별 온도 차 뚜렷",
-      "url": "https://n.news.naver.com/mnews/article/009/0005774123"
+      "title": "게르마늄 가격 폭등에 방긋…고려아연 14% 급등세 [코주부]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004690185"
     },
     {
-      "title": "전세계 공장 멈춘 LG엔솔…'초유의 사태' 24시간 비상 걸렸다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005362695"
+      "title": "LG전자, CES 2027서 소형 프리미엄 오디오 공개한다",
+      "url": "https://n.news.naver.com/mnews/article/011/0004690493"
     },
     {
-      "title": "현대ENG 복합방수공법, 건설신기술 지정…양생 6시간으로",
-      "url": "https://n.news.naver.com/mnews/article/014/0005615117"
+      "title": "국내 유니콘 88%, 모태펀드 투자받고 성장···초기기업 발굴 앞장",
+      "url": "https://n.news.naver.com/mnews/article/277/0005853426"
     },
     {
-      "title": "비트코인 한 달 만에 반토막…'양자컴퓨터 공포'에 4만 달러 붕괴 위기",
-      "url": "https://n.news.naver.com/mnews/article/654/0000215268"
+      "title": "'NHN클라우드 해킹' 도미노…페이코 606만 회원정보 유출(종합)",
+      "url": "https://n.news.naver.com/mnews/article/421/0009333178"
     },
     {
-      "title": "대한상의, 직무교육 넘어 채용까지…'CAREER FAIR'서 기업 30여곳 현장 면접",
-      "url": "https://n.news.naver.com/mnews/article/277/0005852769"
+      "title": "최태원 \"대구, 과감한 도전으로 최첨단 'AI 시티' 도약 가능\"",
+      "url": "https://n.news.naver.com/mnews/article/277/0005853539"
     },
     {
-      "title": "CU, 내년 가맹점 상품 운영에 최대 828만원 지원",
-      "url": "https://n.news.naver.com/mnews/article/092/0002448499"
+      "title": "‘북극항로 범부처 추진체계’ 구축…‘북극항로법’ 시행령 제정",
+      "url": "https://n.news.naver.com/mnews/article/082/0001410844"
     },
     {
-      "title": "지투지바이오, 삼성바이오에피스에 후속 기술이전…대사성질환 치료제 확대",
-      "url": "https://n.news.naver.com/mnews/article/014/0005615145"
+      "title": "대한항공, HD현대중공업과 수출 함정용 무인기 개발 맞손",
+      "url": "https://n.news.naver.com/mnews/article/001/0016486785"
     },
     {
-      "title": "금호타이어, 방산 모빌리티 진출…'아리온스멧'용 에어리스 타이어 공급",
-      "url": "https://n.news.naver.com/mnews/article/277/0005852680"
+      "title": "번스타인, 'D램 변수' 마이크론 투자의견 하향..삼성·하이닉스는 유지",
+      "url": "https://n.news.naver.com/mnews/article/018/0006421740"
     },
     {
-      "title": "관세청, 고액·상습 체납자 258명 공개…개인 최고 농산물 무역업자 4499억원",
-      "url": "https://n.news.naver.com/mnews/article/018/0006421139"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/437/0000524418"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5263.33,
-      "change": 21.78,
-      "change_pct": 0.42
+      "value": 5328.41,
+      "change": 104.47,
+      "change_pct": 2.0
     },
     "kosdaq": {
-      "value": 714.5,
-      "change": 3.11,
-      "change_pct": 0.44
+      "value": 729.53,
+      "change": 22.26,
+      "change_pct": 3.15
     },
     "nasdaq": {
-      "value": 24186.78,
-      "change": -586.24,
-      "change_pct": -2.37
+      "value": 23826.04,
+      "change": -360.74,
+      "change_pct": -1.49
     },
     "usdkrw": {
-      "value": 1315.58,
-      "change": -0.81,
-      "change_pct": -0.06
+      "value": 1321.0,
+      "change": 5.09,
+      "change_pct": 0.39
     }
   },
   "gold": {
-    "price_usd": 3794.3,
-    "price_krw": 4991705,
-    "change": 11.0,
-    "change_pct": 0.29
+    "price_usd": 3809.0,
+    "price_krw": 5031689,
+    "change": 24.2,
+    "change_pct": 0.64
   },
-  "updated": "2026-12-07 11:19",
+  "updated": "2026-12-08 15:59",
   "error": null
 }
