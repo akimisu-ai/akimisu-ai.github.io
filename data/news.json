@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "10월 경상수지 503.6억 달러 '역대 2위'…\"연간 5000억 달러 달성 가능\"(종합)",
-      "url": "https://n.news.naver.com/mnews/article/003/0014369300"
+      "title": "반도체 호황 속 3분기 명목 GDP 29.7%↑…47년 만에 최고치",
+      "url": "https://n.news.naver.com/mnews/article/055/0001409182"
     },
     {
-      "title": "게르마늄 가격 폭등에 방긋…고려아연 14% 급등세 [코주부]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004690185"
+      "title": "삼성전자, 美 데이터센터 냉각업체 모덱서스 19조 인수... 하만의 1.8배 규모",
+      "url": "https://n.news.naver.com/mnews/article/469/0000970291"
     },
     {
-      "title": "LG전자, CES 2027서 소형 프리미엄 오디오 공개한다",
-      "url": "https://n.news.naver.com/mnews/article/011/0004690493"
+      "title": "디지털 온누리, 10일부터 10% 특별할인…최대 17만원 절약",
+      "url": "https://n.news.naver.com/mnews/article/028/0002836011"
     },
     {
-      "title": "국내 유니콘 88%, 모태펀드 투자받고 성장···초기기업 발굴 앞장",
-      "url": "https://n.news.naver.com/mnews/article/277/0005853426"
+      "title": "철도차량 납품지연 막는다…중장기 계획에 수급안정화 반영",
+      "url": "https://n.news.naver.com/mnews/article/277/0005854064"
     },
     {
-      "title": "'NHN클라우드 해킹' 도미노…페이코 606만 회원정보 유출(종합)",
-      "url": "https://n.news.naver.com/mnews/article/421/0009333178"
+      "title": "“공격헬기가 무인기 띄운다”…KAI, 육군 유무인복합 청사진 공개",
+      "url": "https://n.news.naver.com/mnews/article/016/0002734408"
     },
     {
-      "title": "최태원 \"대구, 과감한 도전으로 최첨단 'AI 시티' 도약 가능\"",
-      "url": "https://n.news.naver.com/mnews/article/277/0005853539"
+      "title": "현대차 넥쏘, 한번 충전에 1469㎞…日서 기네스 세계기록",
+      "url": "https://n.news.naver.com/mnews/article/014/0005616428"
     },
     {
-      "title": "‘북극항로 범부처 추진체계’ 구축…‘북극항로법’ 시행령 제정",
-      "url": "https://n.news.naver.com/mnews/article/082/0001410844"
+      "title": "LG디스플레이, 세계 최초 차량용 슬라이더블 OLED로 대한민국 기술대상 수상",
+      "url": "https://n.news.naver.com/mnews/article/011/0004690911"
     },
     {
-      "title": "대한항공, HD현대중공업과 수출 함정용 무인기 개발 맞손",
-      "url": "https://n.news.naver.com/mnews/article/001/0016486785"
+      "title": "LG엔솔, ESS 생산 타격… 데이터센터 인프라 불똥",
+      "url": "https://n.news.naver.com/mnews/article/021/0002838510"
     },
     {
-      "title": "번스타인, 'D램 변수' 마이크론 투자의견 하향..삼성·하이닉스는 유지",
-      "url": "https://n.news.naver.com/mnews/article/018/0006421740"
+      "title": "싼타페 '개뼈다귀' 램프 확 바꼈다…신형 디자인 보니",
+      "url": "https://n.news.naver.com/mnews/article/018/0006422481"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/437/0000524418"
+      "title": "NHN클라우드, 글로벌 스타트업 페스티벌 ‘컴업’ 파트너사로 참여",
+      "url": "https://n.news.naver.com/mnews/article/009/0005775311"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5328.41,
-      "change": 104.47,
-      "change_pct": 2.0
+      "value": 5271.21,
+      "change": -57.2,
+      "change_pct": -1.07
     },
     "kosdaq": {
-      "value": 729.53,
-      "change": 22.26,
-      "change_pct": 3.15
+      "value": 726.0,
+      "change": -3.53,
+      "change_pct": -0.48
     },
     "nasdaq": {
-      "value": 23826.04,
-      "change": -360.74,
-      "change_pct": -1.49
+      "value": 24026.11,
+      "change": 200.07,
+      "change_pct": 0.84
     },
     "usdkrw": {
-      "value": 1321.0,
-      "change": 5.09,
-      "change_pct": 0.39
+      "value": 1318.09,
+      "change": 6.38,
+      "change_pct": 0.49
     }
   },
   "gold": {
-    "price_usd": 3809.0,
-    "price_krw": 5031689,
-    "change": 24.2,
-    "change_pct": 0.64
+    "price_usd": 3796.6,
+    "price_krw": 5004260,
+    "change": -0.5,
+    "change_pct": -0.01
   },
-  "updated": "2026-12-08 15:59",
+  "updated": "2026-12-09 14:21",
   "error": null
 }
