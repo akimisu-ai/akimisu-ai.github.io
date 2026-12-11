@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000934746"
+      "title": "석유 최고가, 6개월 만에 60원 인하…2주 후 추가 조정 검토",
+      "url": "https://n.news.naver.com/mnews/article/015/0005364860"
     },
     {
-      "title": "주택담보대출 4.1조 원 ↑...두 달 연속 오름폭 확대",
-      "url": "https://n.news.naver.com/mnews/article/052/0002444858"
+      "title": "예탁결제원 ‘증권대행 홈페이지’ 해킹으로 주주 63명 개인정보 유출",
+      "url": "https://n.news.naver.com/mnews/article/056/0012311472"
     },
     {
-      "title": "7년 멈춘 日 LNG선 건조…정부 나선다고 부활 가능할까",
-      "url": "https://n.news.naver.com/mnews/article/015/0005363840"
+      "title": "美 시민권 포기한 이재용 장남…이번엔 중동 파병 자원",
+      "url": "https://n.news.naver.com/mnews/article/648/0000053456"
     },
     {
-      "title": "금융위 \"전금업·온투업 해킹에 60억원 탈취…고객 피해 없어\"",
-      "url": "https://n.news.naver.com/mnews/article/374/0000548723"
+      "title": "박상신 DL이앤씨 대표, '심야 소집' 논란 사과…\"책임 있게 변화\"",
+      "url": "https://n.news.naver.com/mnews/article/015/0005364731"
     },
     {
-      "title": "KAI·LIG D&A, 신호정보 분야 공동 수출 나선다",
-      "url": "https://n.news.naver.com/mnews/article/421/0009338190"
+      "title": "‘치이카와’만 붙으면 난리…매장 오픈런에 중고거래 되팔이까지",
+      "url": "https://n.news.naver.com/mnews/article/022/0004182260"
     },
     {
-      "title": "주택공급 통합지원센터 출범…인허가·자금조달 한곳서 지원",
-      "url": "https://n.news.naver.com/mnews/article/001/0016491529"
+      "title": "작년 일자리 24만 개 증가‥건설업, 집계 이래 가장 많이 감소",
+      "url": "https://n.news.naver.com/mnews/article/214/0001541528"
     },
     {
-      "title": "韓상륙 ‘뮤즈’ 써보니…“이걸 만들어볼까요?” 시키지도 않았는데 척척",
-      "url": "https://n.news.naver.com/mnews/article/009/0005775862"
+      "title": "최태원 \"AI 수요 문제없다\"…신현송은 'K자형 성장' 우려",
+      "url": "https://n.news.naver.com/mnews/article/469/0000970903"
     },
     {
-      "title": "코웨이, 모바일 주문 시스템 해킹…고객 정보 7만8000건 유출",
-      "url": "https://n.news.naver.com/mnews/article/629/0000560531"
+      "title": "블랙록 \"AI투자, 인프라 확충→수익성 검증…관건은 수익성\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016494330"
     },
     {
-      "title": "원전 공론화위원회 파행 2주 만 정상화…확대 측 전문위원 복귀",
-      "url": "https://n.news.naver.com/mnews/article/081/0003707483"
+      "title": "올해 외국인 '셀 코리아' 1792억달러…2008년 최대치 5배 넘는 사상 최대",
+      "url": "https://n.news.naver.com/mnews/article/448/0000656889"
     },
     {
-      "title": "국민성장펀드, 해외 창업기업·광산에도 투자한다",
-      "url": "https://n.news.naver.com/mnews/article/015/0005364134"
+      "title": "파랗게 질린 코스피 5.36% 급락⋯외인·기관 동반 이탈",
+      "url": "https://n.news.naver.com/mnews/article/031/0001083347"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5351.09,
-      "change": 90.21,
-      "change_pct": 1.71
+      "value": 5064.32,
+      "change": -286.77,
+      "change_pct": -5.36
     },
     "kosdaq": {
-      "value": 733.78,
-      "change": 9.15,
-      "change_pct": 1.26
+      "value": 707.88,
+      "change": -25.9,
+      "change_pct": -3.53
     },
     "nasdaq": {
-      "value": 24063.38,
-      "change": 37.27,
-      "change_pct": 0.16
+      "value": 23334.34,
+      "change": -729.04,
+      "change_pct": -3.03
     },
     "usdkrw": {
-      "value": 1321.18,
-      "change": 3.92,
-      "change_pct": 0.3
+      "value": 1324.49,
+      "change": 7.39,
+      "change_pct": 0.56
     }
   },
   "gold": {
-    "price_usd": 3789.4,
-    "price_krw": 5006479,
-    "change": -12.4,
-    "change_pct": -0.33
+    "price_usd": 3751.7,
+    "price_krw": 4969089,
+    "change": 5.9,
+    "change_pct": 0.16
   },
-  "updated": "2026-12-10 18:14",
+  "updated": "2026-12-11 19:48",
   "error": null
 }
