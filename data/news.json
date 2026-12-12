@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "석유 최고가, 6개월 만에 60원 인하…2주 후 추가 조정 검토",
-      "url": "https://n.news.naver.com/mnews/article/015/0005364860"
+      "title": "이재용 장남 이지호 중위, UAE 아크부대 자원…8개월간 복무",
+      "url": "https://n.news.naver.com/mnews/article/277/0005854965"
     },
     {
-      "title": "예탁결제원 ‘증권대행 홈페이지’ 해킹으로 주주 63명 개인정보 유출",
-      "url": "https://n.news.naver.com/mnews/article/056/0012311472"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/422/0000935637"
     },
     {
-      "title": "美 시민권 포기한 이재용 장남…이번엔 중동 파병 자원",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053456"
+      "title": "서학개미 최애 ‘속슬(SOXL)’, 사자마자 33% 폭락…지난주 사들인 반도체지수 3배 추종 상품에 6700억 물렸다",
+      "url": "https://n.news.naver.com/mnews/article/021/0002839533"
     },
     {
-      "title": "박상신 DL이앤씨 대표, '심야 소집' 논란 사과…\"책임 있게 변화\"",
-      "url": "https://n.news.naver.com/mnews/article/015/0005364731"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/214/0001541665"
     },
     {
-      "title": "‘치이카와’만 붙으면 난리…매장 오픈런에 중고거래 되팔이까지",
-      "url": "https://n.news.naver.com/mnews/article/022/0004182260"
+      "title": "원·달러 환율, 9.5원 오른 1330.7원",
+      "url": "https://n.news.naver.com/mnews/article/366/0001210965"
     },
     {
-      "title": "작년 일자리 24만 개 증가‥건설업, 집계 이래 가장 많이 감소",
-      "url": "https://n.news.naver.com/mnews/article/214/0001541528"
+      "title": "작년 일자리 24만개 증가…건설업은 집계 이래 최대 감소",
+      "url": "https://n.news.naver.com/mnews/article/001/0016493834"
     },
     {
-      "title": "최태원 \"AI 수요 문제없다\"…신현송은 'K자형 성장' 우려",
-      "url": "https://n.news.naver.com/mnews/article/469/0000970903"
+      "title": "비트코인이 둘로 나뉜다면…어느 쪽이 ‘진짜’일까 [도예리의 디지털자산 노트]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004692113"
     },
     {
-      "title": "블랙록 \"AI투자, 인프라 확충→수익성 검증…관건은 수익성\"",
-      "url": "https://n.news.naver.com/mnews/article/001/0016494330"
+      "title": "현대차그룹, 8.5조원 규모 상생 지원…\"미래차 경쟁력 강화\"",
+      "url": "https://n.news.naver.com/mnews/article/422/0000935254"
     },
     {
-      "title": "올해 외국인 '셀 코리아' 1792억달러…2008년 최대치 5배 넘는 사상 최대",
-      "url": "https://n.news.naver.com/mnews/article/448/0000656889"
+      "title": "피클에 닷츠, 이제 뮤즈까지…AI 비서들 ‘선발 전쟁’",
+      "url": "https://n.news.naver.com/mnews/article/016/0002735671"
     },
     {
-      "title": "파랗게 질린 코스피 5.36% 급락⋯외인·기관 동반 이탈",
-      "url": "https://n.news.naver.com/mnews/article/031/0001083347"
+      "title": "BNK금융그룹, 자회사 5곳 대표이사 최종 후보 선정",
+      "url": "https://n.news.naver.com/mnews/article/001/0016495332"
     }
   ],
   "stocks": {
@@ -53,22 +53,22 @@
       "change_pct": -3.53
     },
     "nasdaq": {
-      "value": 23334.34,
-      "change": -729.04,
-      "change_pct": -3.03
+      "value": 23587.96,
+      "change": 253.62,
+      "change_pct": 1.09
     },
     "usdkrw": {
-      "value": 1324.49,
-      "change": 7.39,
-      "change_pct": 0.56
+      "value": 1323.7,
+      "change": -2.21,
+      "change_pct": -0.17
     }
   },
   "gold": {
-    "price_usd": 3751.7,
-    "price_krw": 4969089,
-    "change": 5.9,
-    "change_pct": 0.16
+    "price_usd": 3743.7,
+    "price_krw": 4955535,
+    "change": -2.1,
+    "change_pct": -0.06
   },
-  "updated": "2026-12-11 19:48",
+  "updated": "2026-12-12 19:53",
   "error": null
 }
