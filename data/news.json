@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "이재용 장남 이지호 중위, UAE 아크부대 자원…8개월간 복무",
-      "url": "https://n.news.naver.com/mnews/article/277/0005854965"
+      "title": "수소 연료전지 버스 한일전…연 47% 성장 ‘블루오션’ 승자는",
+      "url": "https://n.news.naver.com/mnews/article/025/0003572045"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000935637"
+      "title": "BNK 자회사 5곳 CEO 내정 … 3개사에 외부 전문가 수혈",
+      "url": "https://n.news.naver.com/mnews/article/009/0005777183"
     },
     {
-      "title": "서학개미 최애 ‘속슬(SOXL)’, 사자마자 33% 폭락…지난주 사들인 반도체지수 3배 추종 상품에 6700억 물렸다",
-      "url": "https://n.news.naver.com/mnews/article/021/0002839533"
+      "title": "삼전, 하이닉스와 HBM 점유율 격차 1년새 33→9%p",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549058"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/214/0001541665"
+      "title": "상위 20%, 전체 순자산 65.5% 차지… 수도권 부동산 폭등에 자산 쏠림 심화",
+      "url": "https://n.news.naver.com/mnews/article/022/0004182624"
     },
     {
-      "title": "원·달러 환율, 9.5원 오른 1330.7원",
-      "url": "https://n.news.naver.com/mnews/article/366/0001210965"
+      "title": "지하주차장 근무·퇴직 압박까지… DL이앤씨 노조, 직장내 부당행위 제보 공개",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211254"
     },
     {
-      "title": "작년 일자리 24만개 증가…건설업은 집계 이래 최대 감소",
-      "url": "https://n.news.naver.com/mnews/article/001/0016493834"
+      "title": "토종 NPU 3사 경쟁 2라운드…양산·수출통한 성과 ‘시험대’",
+      "url": "https://n.news.naver.com/mnews/article/011/0004692318"
     },
     {
-      "title": "비트코인이 둘로 나뉜다면…어느 쪽이 ‘진짜’일까 [도예리의 디지털자산 노트]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004692113"
+      "title": "키친핏인데 용량 최대로 크게…삼성전자, 비스포크 신제품 공개",
+      "url": "https://n.news.naver.com/mnews/article/001/0016495825"
     },
     {
-      "title": "현대차그룹, 8.5조원 규모 상생 지원…\"미래차 경쟁력 강화\"",
-      "url": "https://n.news.naver.com/mnews/article/422/0000935254"
+      "title": "신규 LNG 열병합발전소 선정 절차 착수... 내년 1월 공고",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211321"
     },
     {
-      "title": "피클에 닷츠, 이제 뮤즈까지…AI 비서들 ‘선발 전쟁’",
-      "url": "https://n.news.naver.com/mnews/article/016/0002735671"
+      "title": "4천원 택배비 결제하려다 270만원 '날벼락'…신종 스미싱 경보",
+      "url": "https://n.news.naver.com/mnews/article/243/0000107121"
     },
     {
-      "title": "BNK금융그룹, 자회사 5곳 대표이사 최종 후보 선정",
-      "url": "https://n.news.naver.com/mnews/article/001/0016495332"
+      "title": "현대홈쇼핑, 태국서 ‘K뷰티 페스타’ 성료…442만 달러 수출 상담",
+      "url": "https://n.news.naver.com/mnews/article/082/0001411517"
     }
   ],
   "stocks": {
@@ -66,9 +66,9 @@
   "gold": {
     "price_usd": 3743.7,
     "price_krw": 4955535,
-    "change": -2.1,
-    "change_pct": -0.06
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-12 19:53",
+  "updated": "2026-12-13 17:59",
   "error": null
 }
