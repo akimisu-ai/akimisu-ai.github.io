@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "수소 연료전지 버스 한일전…연 47% 성장 ‘블루오션’ 승자는",
-      "url": "https://n.news.naver.com/mnews/article/025/0003572045"
+      "title": "경제 6단체, 정년연장 입법 중단 촉구",
+      "url": "https://n.news.naver.com/mnews/article/015/0005365535"
     },
     {
-      "title": "BNK 자회사 5곳 CEO 내정 … 3개사에 외부 전문가 수혈",
-      "url": "https://n.news.naver.com/mnews/article/009/0005777183"
+      "title": "2년 랠리 끝에 금값 급락…KRX 금시장 12년來 최악의 해",
+      "url": "https://n.news.naver.com/mnews/article/448/0000657093"
     },
     {
-      "title": "삼전, 하이닉스와 HBM 점유율 격차 1년새 33→9%p",
-      "url": "https://n.news.naver.com/mnews/article/374/0000549058"
+      "title": "\"낸 돈 26배를 연금으로\"…203만원 내고 5400만원 받은 비결은?",
+      "url": "https://n.news.naver.com/mnews/article/277/0005856194"
     },
     {
-      "title": "상위 20%, 전체 순자산 65.5% 차지… 수도권 부동산 폭등에 자산 쏠림 심화",
-      "url": "https://n.news.naver.com/mnews/article/022/0004182624"
+      "title": "보험 상품설명서 쉽게 개편… 주요 계약정보 첫 장에 담는다",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211483"
     },
     {
-      "title": "지하주차장 근무·퇴직 압박까지… DL이앤씨 노조, 직장내 부당행위 제보 공개",
-      "url": "https://n.news.naver.com/mnews/article/366/0001211254"
+      "title": "원·달러 환율, 1원 내린 1326.7원",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211400"
     },
     {
-      "title": "토종 NPU 3사 경쟁 2라운드…양산·수출통한 성과 ‘시험대’",
-      "url": "https://n.news.naver.com/mnews/article/011/0004692318"
+      "title": "보험사 오너 3세들 전면에…글로벌·AI 직접 챙긴다",
+      "url": "https://n.news.naver.com/mnews/article/009/0005777622"
     },
     {
-      "title": "키친핏인데 용량 최대로 크게…삼성전자, 비스포크 신제품 공개",
-      "url": "https://n.news.naver.com/mnews/article/001/0016495825"
+      "title": "비트코인 옮기기 전 '사전공지'…거래소부터 수탁사까지 '양자 대비'",
+      "url": "https://n.news.naver.com/mnews/article/421/0009344393"
     },
     {
-      "title": "신규 LNG 열병합발전소 선정 절차 착수... 내년 1월 공고",
-      "url": "https://n.news.naver.com/mnews/article/366/0001211321"
+      "title": "대우건설, 목동8단지·신월시영 재건축 동시 수주…2조4350억원 규모",
+      "url": "https://n.news.naver.com/mnews/article/009/0005777586"
     },
     {
-      "title": "4천원 택배비 결제하려다 270만원 '날벼락'…신종 스미싱 경보",
-      "url": "https://n.news.naver.com/mnews/article/243/0000107121"
+      "title": "현대차그룹·산업부 “향후 2~3년이 골든타임”…전기차 경쟁력 강화에 총력",
+      "url": "https://n.news.naver.com/mnews/article/009/0005777400"
     },
     {
-      "title": "현대홈쇼핑, 태국서 ‘K뷰티 페스타’ 성료…442만 달러 수출 상담",
-      "url": "https://n.news.naver.com/mnews/article/082/0001411517"
+      "title": "삼성전자 반도체 부문, 스마트글래스 ‘조건부 반입 허용’",
+      "url": "https://n.news.naver.com/mnews/article/056/0012312599"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5064.32,
-      "change": -286.77,
-      "change_pct": -5.36
+      "value": 5131.24,
+      "change": 66.92,
+      "change_pct": 1.32
     },
     "kosdaq": {
-      "value": 707.88,
-      "change": -25.9,
-      "change_pct": -3.53
+      "value": 734.17,
+      "change": 26.29,
+      "change_pct": 3.71
     },
     "nasdaq": {
       "value": 23587.96,
@@ -58,17 +58,17 @@
       "change_pct": 1.09
     },
     "usdkrw": {
-      "value": 1323.7,
-      "change": -2.21,
-      "change_pct": -0.17
+      "value": 1325.98,
+      "change": 0.07,
+      "change_pct": 0.01
     }
   },
   "gold": {
-    "price_usd": 3743.7,
-    "price_krw": 4955535,
+    "price_usd": 3711.2,
+    "price_krw": 4920976,
     "change": 0.0,
     "change_pct": 0.0
   },
-  "updated": "2026-12-13 17:59",
+  "updated": "2026-12-14 18:23",
   "error": null
 }
