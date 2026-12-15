@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "경제 6단체, 정년연장 입법 중단 촉구",
-      "url": "https://n.news.naver.com/mnews/article/015/0005365535"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/055/0001410613"
     },
     {
-      "title": "2년 랠리 끝에 금값 급락…KRX 금시장 12년來 최악의 해",
-      "url": "https://n.news.naver.com/mnews/article/448/0000657093"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/056/0012313650"
     },
     {
-      "title": "\"낸 돈 26배를 연금으로\"…203만원 내고 5400만원 받은 비결은?",
-      "url": "https://n.news.naver.com/mnews/article/277/0005856194"
+      "title": "[단독] 용인 SK하이닉스 반도체 팹 건설 현장서 정전… “원인 파악 중”",
+      "url": "https://n.news.naver.com/mnews/article/366/0001211819"
     },
     {
-      "title": "보험 상품설명서 쉽게 개편… 주요 계약정보 첫 장에 담는다",
-      "url": "https://n.news.naver.com/mnews/article/366/0001211483"
+      "title": "SK하이닉스, 日 미야기에 반도체 후공정 공장 추진",
+      "url": "https://n.news.naver.com/mnews/article/018/0006425366"
     },
     {
-      "title": "원·달러 환율, 1원 내린 1326.7원",
-      "url": "https://n.news.naver.com/mnews/article/366/0001211400"
+      "title": "인터넷은행 출범 10년…“AI 시대, 디지털뱅크로 이름 바꾸자”",
+      "url": "https://n.news.naver.com/mnews/article/009/0005778167"
     },
     {
-      "title": "보험사 오너 3세들 전면에…글로벌·AI 직접 챙긴다",
-      "url": "https://n.news.naver.com/mnews/article/009/0005777622"
+      "title": "중기부, 공정위에 세라젬 고발 요청 “中企 기술자료 중국 계열사에 유출”",
+      "url": "https://n.news.naver.com/mnews/article/016/0002737432"
     },
     {
-      "title": "비트코인 옮기기 전 '사전공지'…거래소부터 수탁사까지 '양자 대비'",
-      "url": "https://n.news.naver.com/mnews/article/421/0009344393"
+      "title": "[속보] 한은 총재 \"소비자물가 상승률 2% 목표제 유지하기로\"",
+      "url": "https://n.news.naver.com/mnews/article/082/0001411878"
     },
     {
-      "title": "대우건설, 목동8단지·신월시영 재건축 동시 수주…2조4350억원 규모",
-      "url": "https://n.news.naver.com/mnews/article/009/0005777586"
+      "title": "에이피알, 첫 의료기기 '맥스트리' 출격…\"향후 5년간 1만대 판매\"(종합)",
+      "url": "https://n.news.naver.com/mnews/article/277/0005856703"
     },
     {
-      "title": "현대차그룹·산업부 “향후 2~3년이 골든타임”…전기차 경쟁력 강화에 총력",
-      "url": "https://n.news.naver.com/mnews/article/009/0005777400"
+      "title": "내 연금 얼마나 받을까…통합연금포털서 수령액·수익률 한눈에",
+      "url": "https://n.news.naver.com/mnews/article/001/0016499770"
     },
     {
-      "title": "삼성전자 반도체 부문, 스마트글래스 ‘조건부 반입 허용’",
-      "url": "https://n.news.naver.com/mnews/article/056/0012312599"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/422/0000936630"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5131.24,
-      "change": 66.92,
-      "change_pct": 1.32
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 734.17,
-      "change": 26.29,
-      "change_pct": 3.71
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 23587.96,
-      "change": 253.62,
-      "change_pct": 1.09
+      "value": 23327.07,
+      "change": 18.32,
+      "change_pct": 0.08
     },
     "usdkrw": {
-      "value": 1325.98,
-      "change": 0.07,
-      "change_pct": 0.01
+      "value": 1340.15,
+      "change": 16.83,
+      "change_pct": 1.27
     }
   },
   "gold": {
-    "price_usd": 3711.2,
-    "price_krw": 4920976,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3717.0,
+    "price_krw": 4981337,
+    "change": 27.4,
+    "change_pct": 0.74
   },
-  "updated": "2026-12-14 18:23",
+  "updated": "2026-12-16 00:17",
   "error": null
 }
