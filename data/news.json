@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/055/0001410613"
+      "title": "한국철도공사-국가철도공단, 철도자산 공동 개발 본격 추진",
+      "url": "https://n.news.naver.com/mnews/article/015/0005366333"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/056/0012313650"
+      "url": "https://n.news.naver.com/mnews/article/052/0002447712"
     },
     {
-      "title": "[단독] 용인 SK하이닉스 반도체 팹 건설 현장서 정전… “원인 파악 중”",
-      "url": "https://n.news.naver.com/mnews/article/366/0001211819"
+      "title": "소폭 반등한 코스피… 외국인 자금 이탈은 지속[마켓뷰]",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212128"
     },
     {
-      "title": "SK하이닉스, 日 미야기에 반도체 후공정 공장 추진",
-      "url": "https://n.news.naver.com/mnews/article/018/0006425366"
+      "title": "박홍근 \"지금이 구조전환 골든타임…연구기관과 긴밀 협업\"",
+      "url": "https://n.news.naver.com/mnews/article/003/0014387676"
     },
     {
-      "title": "인터넷은행 출범 10년…“AI 시대, 디지털뱅크로 이름 바꾸자”",
-      "url": "https://n.news.naver.com/mnews/article/009/0005778167"
+      "title": "맞벌이 부부 월세도 세액공제…국세청 연말정산 꿀팁 카톡 발송",
+      "url": "https://n.news.naver.com/mnews/article/079/0004220930"
     },
     {
-      "title": "중기부, 공정위에 세라젬 고발 요청 “中企 기술자료 중국 계열사에 유출”",
-      "url": "https://n.news.naver.com/mnews/article/016/0002737432"
+      "title": "'2040 탈석탄' 본격화…석탄발전 4~6기 LNG 전환",
+      "url": "https://n.news.naver.com/mnews/article/057/0001982943"
     },
     {
-      "title": "[속보] 한은 총재 \"소비자물가 상승률 2% 목표제 유지하기로\"",
-      "url": "https://n.news.naver.com/mnews/article/082/0001411878"
+      "title": "재정사업 평가 따라 예산 감액 차등화…정부, 내년 평가지침 확정",
+      "url": "https://n.news.naver.com/mnews/article/374/0000549782"
     },
     {
-      "title": "에이피알, 첫 의료기기 '맥스트리' 출격…\"향후 5년간 1만대 판매\"(종합)",
-      "url": "https://n.news.naver.com/mnews/article/277/0005856703"
+      "title": "38년 양강 체제 종료… ‘23조 메가 캐리어’ 통합 대한항공 17일 이륙",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212116"
     },
     {
-      "title": "내 연금 얼마나 받을까…통합연금포털서 수령액·수익률 한눈에",
-      "url": "https://n.news.naver.com/mnews/article/001/0016499770"
+      "title": "17년 만에 300곳 넘긴 부실징후기업…부동산·대기업 두배 급증",
+      "url": "https://n.news.naver.com/mnews/article/022/0004183536"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000936630"
+      "title": "비트코인 숨 돌렸지만…ETF는 사흘째 썰물[코인뉴스]",
+      "url": "https://n.news.naver.com/mnews/article/119/0003166906"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5039.69,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
+      "value": 732.52,
+      "change": 0.0,
+      "change_pct": 0.0
+    },
+    "nasdaq": {
       "value": NaN,
       "change": NaN,
       "change_pct": NaN
     },
-    "nasdaq": {
-      "value": 23327.07,
-      "change": 18.32,
-      "change_pct": 0.08
-    },
     "usdkrw": {
-      "value": 1340.15,
-      "change": 16.83,
-      "change_pct": 1.27
+      "value": 1359.28,
+      "change": 36.04,
+      "change_pct": 2.72
     }
   },
   "gold": {
-    "price_usd": 3717.0,
-    "price_krw": 4981337,
-    "change": 27.4,
-    "change_pct": 0.74
+    "price_usd": 3680.4,
+    "price_krw": 5002693,
+    "change": -57.7,
+    "change_pct": -1.54
   },
-  "updated": "2026-12-16 00:17",
+  "updated": "2026-12-16 18:26",
   "error": null
 }
