@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "한국철도공사-국가철도공단, 철도자산 공동 개발 본격 추진",
-      "url": "https://n.news.naver.com/mnews/article/015/0005366333"
+      "title": "산업화 떠받친 석탄발전…2040년 60기 퇴장",
+      "url": "https://n.news.naver.com/mnews/article/029/0003064833"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/052/0002447712"
+      "title": "쿠팡·JW중외제약 입주 화성 물류센터 매물로…몸값 2900억 전망",
+      "url": "https://n.news.naver.com/mnews/article/015/0005366270"
     },
     {
-      "title": "소폭 반등한 코스피… 외국인 자금 이탈은 지속[마켓뷰]",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212128"
+      "title": "고금리에 금 15%·비트코인 46% 하락...자금, 채권으로 이동",
+      "url": "https://n.news.naver.com/mnews/article/052/0002447498"
     },
     {
-      "title": "박홍근 \"지금이 구조전환 골든타임…연구기관과 긴밀 협업\"",
-      "url": "https://n.news.naver.com/mnews/article/003/0014387676"
+      "title": "美 반도체주 급등에 코스피 2% 상승... 외국인은 10거래일 연속 ‘팔자’",
+      "url": "https://n.news.naver.com/mnews/article/022/0004183770"
     },
     {
-      "title": "맞벌이 부부 월세도 세액공제…국세청 연말정산 꿀팁 카톡 발송",
-      "url": "https://n.news.naver.com/mnews/article/079/0004220930"
+      "title": "대한항공, 6년 만에 아시아나 통합 완료…'퍼스트무버'에 방점",
+      "url": "https://n.news.naver.com/mnews/article/293/0000094927"
     },
     {
-      "title": "'2040 탈석탄' 본격화…석탄발전 4~6기 LNG 전환",
-      "url": "https://n.news.naver.com/mnews/article/057/0001982943"
+      "title": "한국은행 부서장, ‘지방 이전 반대’ 단체성명 발표",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212237"
     },
     {
-      "title": "재정사업 평가 따라 예산 감액 차등화…정부, 내년 평가지침 확정",
-      "url": "https://n.news.naver.com/mnews/article/374/0000549782"
+      "title": "벤츠 'G 63 다크 나이트 에디션'…유·무광 블랙 투톤에 585마력[주목!신차]",
+      "url": "https://n.news.naver.com/mnews/article/003/0014388661"
     },
     {
-      "title": "38년 양강 체제 종료… ‘23조 메가 캐리어’ 통합 대한항공 17일 이륙",
-      "url": "https://n.news.naver.com/mnews/article/366/0001212116"
+      "title": "자녀 있으면 신용카드 소득공제 더 해준다... 최대 400만원으로 확대",
+      "url": "https://n.news.naver.com/mnews/article/366/0001212123"
     },
     {
-      "title": "17년 만에 300곳 넘긴 부실징후기업…부동산·대기업 두배 급증",
-      "url": "https://n.news.naver.com/mnews/article/022/0004183536"
+      "title": "근로시간 단축의 역설…일하는 시간 줄이니 임금 격차 커졌다[라정주의 경제터치]",
+      "url": "https://n.news.naver.com/mnews/article/586/0000144493"
     },
     {
-      "title": "비트코인 숨 돌렸지만…ETF는 사흘째 썰물[코인뉴스]",
-      "url": "https://n.news.naver.com/mnews/article/119/0003166906"
+      "title": "이재현 CJ회장 \"전세계 삶의 방식 이끄는 글로벌 라이프스타일 리더 될 것\"",
+      "url": "https://n.news.naver.com/mnews/article/008/0005456547"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5039.69,
+      "value": 5114.87,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 732.52,
+      "value": 736.61,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 23448.5,
+      "change": 342.07,
+      "change_pct": 1.48
     },
     "usdkrw": {
-      "value": 1359.28,
-      "change": 36.04,
-      "change_pct": 2.72
+      "value": 1352.38,
+      "change": 11.49,
+      "change_pct": 0.86
     }
   },
   "gold": {
-    "price_usd": 3680.4,
-    "price_krw": 5002693,
-    "change": -57.7,
-    "change_pct": -1.54
+    "price_usd": 3686.0,
+    "price_krw": 4984872,
+    "change": -52.1,
+    "change_pct": -1.39
   },
-  "updated": "2026-12-16 18:26",
+  "updated": "2026-12-17 10:43",
   "error": null
 }
