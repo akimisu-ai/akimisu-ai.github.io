@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "원전공론화위 \"2040년 원전 비중 30~50% 유지\" 권고",
-      "url": "https://n.news.naver.com/mnews/article/422/0000937190"
+      "title": "정부, 대미투자 1호 프로젝트에 76억 달러 추가송금 결정",
+      "url": "https://n.news.naver.com/mnews/article/055/0001411446"
     },
     {
-      "title": "“같이 일하기 역겹다”…대한항공 직원들, 아시아나 비하 논란",
-      "url": "https://n.news.naver.com/mnews/article/009/0005779211"
+      "title": "수도권 규제지역 유지…서울 전역·경기 12곳 토허구역 6개월 연장",
+      "url": "https://n.news.naver.com/mnews/article/421/0009353146"
     },
     {
-      "title": "한은 \"이전에 최소 9천600억 원…중앙은행, 행정기관 아냐\"",
-      "url": "https://n.news.naver.com/mnews/article/055/0001411296"
+      "title": "총재부터 일반 팀원까지…한은 지방 이전 반대 목소리 커졌다(종합)",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858437"
     },
     {
-      "title": "삼성전자, 美 반도체 투자 1330억달러로 확대…테일러 공장 3곳 더 짓는다",
-      "url": "https://n.news.naver.com/mnews/article/023/0004015878"
+      "title": "‘메모리 풍향계’ 마이크론, 또 사상 최대 실적…“2028년까지 공급난”",
+      "url": "https://n.news.naver.com/mnews/article/028/0002837487"
     },
     {
-      "title": "이재현 CJ 회장 \"K 넘어 글로벌 라이프스타일 리더로\"",
-      "url": "https://n.news.naver.com/mnews/article/374/0000549910"
+      "title": "상상인플러스저축은행서 또 개인정보 유출…통장 비번까지 털렸다",
+      "url": "https://n.news.naver.com/mnews/article/421/0009353090"
     },
     {
-      "title": "부품 떨어뜨린 뒤 실수 만회… ‘일꾼’ 아틀라스의 진화",
-      "url": "https://n.news.naver.com/mnews/article/005/0001892032"
+      "title": "테일러메이드 인수 접은 F&F…1조 실탄으로 새 성장동력 찾는다",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427768"
     },
     {
-      "title": "SK이노, 비톨과 인천석화 공동경영…\"장기적 사업 협력\"",
-      "url": "https://n.news.naver.com/mnews/article/008/0005456922"
+      "title": "현대차그룹, '데이터센터 10조원·태양광 200㎿' 새만금 AI 투자 확대",
+      "url": "https://n.news.naver.com/mnews/article/079/0004221729"
     },
     {
-      "title": "현대차그룹, 삼성SDS 출신 AI 전문가 영입…현대오토에버 대표에 신계영",
-      "url": "https://n.news.naver.com/mnews/article/028/0002837383"
+      "title": "\"회장님, 존경합니다\" 작년 이어 올해도…이재용 '가장 존경하는 리더' 1위",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858487"
     },
     {
-      "title": "무신사, 입점 브랜드 경쟁력 키운다…마케팅 노하우 전수",
-      "url": "https://n.news.naver.com/mnews/article/016/0002738707"
+      "title": "\"오늘은 장관 다음엔 손님으로\"…홍지선, 설 연휴 '직계약 휴게소' 시동",
+      "url": "https://n.news.naver.com/mnews/article/277/0005858460"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/052/0002448230"
+      "title": "우리금융, 정보보호센터 신설…포용금융·영업 경쟁력 강화",
+      "url": "https://n.news.naver.com/mnews/article/018/0006427777"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5153.66,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 743.46,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "nasdaq": {
-      "value": 24420.18,
-      "change": 971.68,
-      "change_pct": 4.14
+      "value": 24888.18,
+      "change": 468.0,
+      "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1336.88,
-      "change": -16.32,
-      "change_pct": -1.21
+      "value": 1338.8,
+      "change": -14.4,
+      "change_pct": -1.06
     }
   },
   "gold": {
-    "price_usd": 3713.2,
-    "price_krw": 4964102,
-    "change": 74.4,
-    "change_pct": 2.04
+    "price_usd": 3675.1,
+    "price_krw": 4920224,
+    "change": -59.5,
+    "change_pct": -1.59
   },
-  "updated": "2026-12-18 09:15",
+  "updated": "2026-12-19 09:08",
   "error": null
 }
