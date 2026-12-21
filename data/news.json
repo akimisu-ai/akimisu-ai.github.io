@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "바이오시밀러 문턱 낮춘 美의회…韓기업엔 기회이자 위기[바이오사이언스]",
-      "url": "https://n.news.naver.com/mnews/article/001/0016508847"
+      "title": "양양공항, 3년7개월 만 국제선 재개…상하이 주 2회 운항",
+      "url": "https://n.news.naver.com/mnews/article/018/0006428156"
     },
     {
-      "title": "배달 오토바이 못 가는 '천룡인 아파트' 청담르엘",
-      "url": "https://n.news.naver.com/mnews/article/648/0000053659"
+      "title": "한은 지방 이전 놓고 찬반 논리 팽팽…핵심은 ‘효율성·독립성’ 여부",
+      "url": "https://n.news.naver.com/mnews/article/032/0003490177"
     },
     {
-      "title": "한국은행 노조, 정부·여당에 \"이전 계획 발표 전 노조와 공개토론 촉구\"",
-      "url": "https://n.news.naver.com/mnews/article/277/0005858626"
+      "title": "‘항공기 230대’ 통합 대한항공 출항… 표값 오를까?",
+      "url": "https://n.news.naver.com/mnews/article/023/0004016497"
     },
     {
-      "title": "바닥 찍고 반등했지만…외국인 11조 매도 여전[이번주 증시는?]",
-      "url": "https://n.news.naver.com/mnews/article/014/0005621617"
+      "title": "유럽서 136조원 번 구글…낸 세금은 1%대",
+      "url": "https://n.news.naver.com/mnews/article/374/0000550447"
     },
     {
-      "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
-      "url": "https://n.news.naver.com/mnews/article/055/0001411638"
-    },
-    {
-      "title": "금융권, 양자컴퓨터 위협에 공동 대응…양자내성암호 전환 논의",
-      "url": "https://n.news.naver.com/mnews/article/001/0016509359"
-    },
-    {
-      "title": "마사회 본사 유치에 '레저세 최대 50% 감면' 내건 제주",
-      "url": "https://n.news.naver.com/mnews/article/014/0005621733"
-    },
-    {
-      "title": "\"18만전자 다시 보려면 30년 걸려\"…삼전닉스에 충격 전망 [종목+]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367648"
-    },
-    {
-      "title": "\"환불 불가·딸기값 오르면 추가금\"…크리스마스 케이크 사전예약 조건 논란[이슈N]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014393590"
+      "title": "실손보험료 인상폭 3년 연속 커지나…내년 8~9% 전망",
+      "url": "https://n.news.naver.com/mnews/article/003/0014394726"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/052/0002448950"
+      "url": "https://n.news.naver.com/mnews/article/448/0000658628"
+    },
+    {
+      "title": "6년 전엔 ‘이전 대상 제외’였는데…집단 반발 부른 ‘속도전’",
+      "url": "https://n.news.naver.com/mnews/article/032/0003490159"
+    },
+    {
+      "title": "내년 1분기 전기요금 동결…연료비 조정단가 '+5원' 유지",
+      "url": "https://n.news.naver.com/mnews/article/015/0005367872"
+    },
+    {
+      "title": "\"국산차의 한계를 넘다\"…K-럭셔리의 새 기준, 제네시스 GV90 네오룬 [기똥찬 모빌리티]",
+      "url": "https://n.news.naver.com/mnews/article/014/0005622058"
+    },
+    {
+      "title": "정부, 통폐합 공공기관 직원에 특별수당 480만원 지급한다",
+      "url": "https://n.news.naver.com/mnews/article/081/0003710706"
     }
   ],
   "stocks": {
     "kospi": {
       "value": 5150.48,
-      "change": -3.18,
-      "change_pct": -0.06
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
       "value": 746.92,
-      "change": 3.46,
-      "change_pct": 0.47
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
       "value": 24888.18,
@@ -58,17 +58,17 @@
       "change_pct": 1.92
     },
     "usdkrw": {
-      "value": 1347.0,
-      "change": 8.2,
-      "change_pct": 0.61
+      "value": 1343.08,
+      "change": 4.28,
+      "change_pct": 0.32
     }
   },
   "gold": {
-    "price_usd": 3677.9,
-    "price_krw": 4954131,
-    "change": -56.7,
-    "change_pct": -1.52
+    "price_usd": 3688.8,
+    "price_krw": 4954353,
+    "change": 10.9,
+    "change_pct": 0.3
   },
-  "updated": "2026-12-20 08:45",
+  "updated": "2026-12-21 09:14",
   "error": null
 }
