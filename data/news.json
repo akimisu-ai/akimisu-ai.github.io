@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "양양공항, 3년7개월 만 국제선 재개…상하이 주 2회 운항",
-      "url": "https://n.news.naver.com/mnews/article/018/0006428156"
+      "title": "방학역 도심 공공주택 420가구 조성…2027년 하반기 착공",
+      "url": "https://n.news.naver.com/mnews/article/421/0009358398"
     },
     {
-      "title": "한은 지방 이전 놓고 찬반 논리 팽팽…핵심은 ‘효율성·독립성’ 여부",
-      "url": "https://n.news.naver.com/mnews/article/032/0003490177"
+      "title": "100만원 잘 갚으면 500만원, 500만원 잘 갚으면 3000만원까지 빌려준다",
+      "url": "https://n.news.naver.com/mnews/article/016/0002740212"
     },
     {
-      "title": "‘항공기 230대’ 통합 대한항공 출항… 표값 오를까?",
-      "url": "https://n.news.naver.com/mnews/article/023/0004016497"
+      "title": "월 소득 1026만 원 맞벌이 신혼부부도 공공임대 입주…중산층까지 문턱 낮춘다",
+      "url": "https://n.news.naver.com/mnews/article/011/0004695377"
     },
     {
-      "title": "유럽서 136조원 번 구글…낸 세금은 1%대",
-      "url": "https://n.news.naver.com/mnews/article/374/0000550447"
+      "title": "중기부, 내년 R&D 지원사업에 2조5644억원 예산 투입…'역대 최대 규모'",
+      "url": "https://n.news.naver.com/mnews/article/277/0005859599"
     },
     {
-      "title": "실손보험료 인상폭 3년 연속 커지나…내년 8~9% 전망",
-      "url": "https://n.news.naver.com/mnews/article/003/0014394726"
+      "title": "\"허리 안 굽혀도 된다\"…기아, 4790만원 'PV5 카고 하이루프' 계약 개시",
+      "url": "https://n.news.naver.com/mnews/article/277/0005859405"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/448/0000658628"
+      "title": "정부 “내년 공공·민간 일자리 240만개 만들 것”[2027 경제정책]",
+      "url": "https://n.news.naver.com/mnews/article/366/0001213225"
     },
     {
-      "title": "6년 전엔 ‘이전 대상 제외’였는데…집단 반발 부른 ‘속도전’",
-      "url": "https://n.news.naver.com/mnews/article/032/0003490159"
+      "title": "700만명에 일자리·금융·주거 지원…'3대 민생프로젝트' 50조 투입 [2027경제정책]",
+      "url": "https://n.news.naver.com/mnews/article/003/0014398757"
     },
     {
-      "title": "내년 1분기 전기요금 동결…연료비 조정단가 '+5원' 유지",
-      "url": "https://n.news.naver.com/mnews/article/015/0005367872"
+      "title": "노태문 “삼성 TV·가전·모바일에 에이전틱 AI 적용”…4.8억명 생태계 키운다",
+      "url": "https://n.news.naver.com/mnews/article/011/0004695345"
     },
     {
-      "title": "\"국산차의 한계를 넘다\"…K-럭셔리의 새 기준, 제네시스 GV90 네오룬 [기똥찬 모빌리티]",
-      "url": "https://n.news.naver.com/mnews/article/014/0005622058"
+      "title": "삼양그룹 수당재단, 가족돌봄청소년 지원 장학금 확대",
+      "url": "https://n.news.naver.com/mnews/article/008/0005458601"
     },
     {
-      "title": "정부, 통폐합 공공기관 직원에 특별수당 480만원 지급한다",
-      "url": "https://n.news.naver.com/mnews/article/081/0003710706"
+      "title": "서울 아파트 거래 27% 감소…강남 멈출 때, 동북권 1.59% 뛰었다 [부동산360]",
+      "url": "https://n.news.naver.com/mnews/article/016/0002740067"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5150.48,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 5207.28,
+      "change": -83.06,
+      "change_pct": -1.57
     },
     "kosdaq": {
-      "value": 746.92,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 749.49,
+      "change": -9.7,
+      "change_pct": -1.28
     },
     "nasdaq": {
-      "value": 24888.18,
-      "change": 468.0,
-      "change_pct": 1.92
+      "value": 25017.28,
+      "change": 129.1,
+      "change_pct": 0.52
     },
     "usdkrw": {
-      "value": 1343.08,
-      "change": 4.28,
-      "change_pct": 0.32
+      "value": 1337.86,
+      "change": -4.54,
+      "change_pct": -0.34
     }
   },
   "gold": {
-    "price_usd": 3688.8,
-    "price_krw": 4954353,
-    "change": 10.9,
-    "change_pct": 0.3
+    "price_usd": 3634.2,
+    "price_krw": 4862050,
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-21 09:14",
+  "updated": "2026-12-22 11:34",
   "error": null
 }
