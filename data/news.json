@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "\"HBM 강국 넘어 '메모리 파운드리'로..AI 반도체 고객과 공동설계해야\"",
-      "url": "https://n.news.naver.com/mnews/article/014/0005623475"
+      "title": "6년 실증 끝, 의료용 대마 규제 빗장 풀리나…\"6.5조 신시장 진출 기대\"",
+      "url": "https://n.news.naver.com/mnews/article/421/0009362865"
     },
     {
-      "title": "산업용 전기료, 내년 4월부터 지역별 차등인하",
-      "url": "https://n.news.naver.com/mnews/article/008/0005459139"
+      "title": "사업자 35만6972명은 '작년 매출 0원'…1년새 4만6260명 급증",
+      "url": "https://n.news.naver.com/mnews/article/658/0000164813"
     },
     {
-      "title": "내년 공적주택 22만가구 공급… 중산층에 '최장 20년' 임대 [2027 경제정책방향]",
-      "url": "https://n.news.naver.com/mnews/article/014/0005623206"
+      "title": "롯데면세점, 아이들이 직접 고른 크리스마스 선물 전달",
+      "url": "https://n.news.naver.com/mnews/article/421/0009362961"
     },
     {
-      "title": "엔비디아 강등·수출통제에도…프리마켓 삼전·SK하닉 강보합 출발",
-      "url": "https://n.news.naver.com/mnews/article/029/0003065931"
+      "title": "대구 로봇산업 키운다…1.2조 투자부터 제조현장 보급까지",
+      "url": "https://n.news.naver.com/mnews/article/008/0005459496"
     },
     {
-      "title": "현대차그룹, 연말 이웃사랑 성금 250억원 전달…누적 4천890억원",
-      "url": "https://n.news.naver.com/mnews/article/001/0016515497"
-    },
-    {
-      "title": "\"비트코인 551개 전량 '테더'로 바꾼다\"…비트맥스, 장 초반 상한가 [종목 NOW]",
-      "url": "https://n.news.naver.com/mnews/article/014/0005622810"
-    },
-    {
-      "title": "포스코인터내셔널, 인도네시아 안다만 해상 가스전 인수…동남아 에너지 거점 확보",
-      "url": "https://n.news.naver.com/mnews/article/277/0005859965"
+      "title": "G마켓, 성탄·신정에도 '스타배송' 정상 운영…익일 도착 보장",
+      "url": "https://n.news.naver.com/mnews/article/001/0016518248"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/057/0001983808"
+      "url": "https://n.news.naver.com/mnews/article/422/0000939238"
     },
     {
-      "title": "정부, 서민금융 지원 확대에 한은 발권력 활용도 검토",
-      "url": "https://n.news.naver.com/mnews/article/001/0016515366"
+      "title": "정부 \"한은, 지방 이전 인지했다\"…한은 노조 \"허위 사실에 법적 대응\"(종합)[공공기관 이전]",
+      "url": "https://n.news.naver.com/mnews/article/003/0014402425"
     },
     {
-      "title": "삼성전자 노태문 \"AI에 어디까지 맡길지는 사용자가 결정\"…클라우드 보안 솔루션 예고",
-      "url": "https://n.news.naver.com/mnews/article/437/0000526815"
+      "title": "비트맥스, 3거래일 연속 상한가…비트코인 전량 매각 영향",
+      "url": "https://n.news.naver.com/mnews/article/008/0005459799"
+    },
+    {
+      "title": "롯데웰푸드, 연말 맞아 2.6억원 상당 분유·영유아식 기부",
+      "url": "https://n.news.naver.com/mnews/article/277/0005860607"
+    },
+    {
+      "title": "초록 커튼 앞 종 당기니 와인 한 잔…성수에 열린 하정우의 ‘가든 파티’",
+      "url": "https://n.news.naver.com/mnews/article/009/0005781647"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5295.78,
+      "value": 5247.09,
       "change": 0.0,
       "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 745.16,
+      "value": 741.61,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 24745.98,
-      "change": -271.3,
-      "change_pct": -1.08
+      "value": 25028.96,
+      "change": 282.98,
+      "change_pct": 1.14
     },
     "usdkrw": {
-      "value": 1335.08,
-      "change": 3.57,
-      "change_pct": 0.27
+      "value": 1336.44,
+      "change": 0.11,
+      "change_pct": 0.01
     }
   },
   "gold": {
-    "price_usd": 3619.8,
-    "price_krw": 4832722,
-    "change": -16.1,
-    "change_pct": -0.44
+    "price_usd": 3622.9,
+    "price_krw": 4841788,
+    "change": 15.6,
+    "change_pct": 0.43
   },
-  "updated": "2026-12-23 10:06",
+  "updated": "2026-12-24 10:13",
   "error": null
 }
