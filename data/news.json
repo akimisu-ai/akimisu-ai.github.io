@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "6년 실증 끝, 의료용 대마 규제 빗장 풀리나…\"6.5조 신시장 진출 기대\"",
-      "url": "https://n.news.naver.com/mnews/article/421/0009362865"
+      "title": "'20억 로또' 디에이치 반포124 내달 4일 청약",
+      "url": "https://n.news.naver.com/mnews/article/014/0005624481"
     },
     {
-      "title": "사업자 35만6972명은 '작년 매출 0원'…1년새 4만6260명 급증",
-      "url": "https://n.news.naver.com/mnews/article/658/0000164813"
+      "title": "현대차, 자동차도 로봇도 선두에 선다...아틀라스로 ‘로봇리더십’ 각인",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782115"
     },
     {
-      "title": "롯데면세점, 아이들이 직접 고른 크리스마스 선물 전달",
-      "url": "https://n.news.naver.com/mnews/article/421/0009362961"
+      "title": "“97만 교육가족 재산권 지킨다”…교직원공제회 노사 '강제 지방이전 반대' 한목소리",
+      "url": "https://n.news.naver.com/mnews/article/018/0006430779"
     },
     {
-      "title": "대구 로봇산업 키운다…1.2조 투자부터 제조현장 보급까지",
-      "url": "https://n.news.naver.com/mnews/article/008/0005459496"
-    },
-    {
-      "title": "G마켓, 성탄·신정에도 '스타배송' 정상 운영…익일 도착 보장",
-      "url": "https://n.news.naver.com/mnews/article/001/0016518248"
+      "title": "“남에게는 실속 있게, 나에게는 아낌없이”…달라진 연말 선물 공식",
+      "url": "https://n.news.naver.com/mnews/article/081/0003712307"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/422/0000939238"
+      "url": "https://n.news.naver.com/mnews/article/056/0012319920"
     },
     {
-      "title": "정부 \"한은, 지방 이전 인지했다\"…한은 노조 \"허위 사실에 법적 대응\"(종합)[공공기관 이전]",
-      "url": "https://n.news.naver.com/mnews/article/003/0014402425"
+      "title": "주가 급락에 국내주식 비중 한시 확대 종료…국민연금 내년 최대 보유 한도 26.8% [시그널]",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696478"
     },
     {
-      "title": "비트맥스, 3거래일 연속 상한가…비트코인 전량 매각 영향",
-      "url": "https://n.news.naver.com/mnews/article/008/0005459799"
+      "title": "\"협동조합 주인, 정부 아냐\"…청와대 앞에 선 금융노조",
+      "url": "https://n.news.naver.com/mnews/article/079/0004223798"
     },
     {
-      "title": "롯데웰푸드, 연말 맞아 2.6억원 상당 분유·영유아식 기부",
-      "url": "https://n.news.naver.com/mnews/article/277/0005860607"
+      "title": "SK, 작년보다 2배 많은 400억 이웃사랑 성금",
+      "url": "https://n.news.naver.com/mnews/article/081/0003712254"
     },
     {
-      "title": "초록 커튼 앞 종 당기니 와인 한 잔…성수에 열린 하정우의 ‘가든 파티’",
-      "url": "https://n.news.naver.com/mnews/article/009/0005781647"
+      "title": "KB손보, 경영전략부문 신설… 보험 업무 전반에 AI 도입 확대",
+      "url": "https://n.news.naver.com/mnews/article/366/0001213960"
+    },
+    {
+      "title": "밤 10시 직원 전원 소집…이해욱 DL 회장, 25일 만에 사과",
+      "url": "https://n.news.naver.com/mnews/article/015/0005369485"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5247.09,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": NaN,
+      "change": NaN,
+      "change_pct": NaN
     },
     "kosdaq": {
-      "value": 741.61,
+      "value": 740.53,
       "change": 0.0,
       "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25028.96,
-      "change": 282.98,
-      "change_pct": 1.14
+      "value": 25187.15,
+      "change": 158.19,
+      "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1336.44,
-      "change": 0.11,
-      "change_pct": 0.01
+      "value": 1332.99,
+      "change": -3.26,
+      "change_pct": -0.24
     }
   },
   "gold": {
-    "price_usd": 3622.9,
-    "price_krw": 4841788,
-    "change": 15.6,
-    "change_pct": 0.43
+    "price_usd": 3646.7,
+    "price_krw": 4861014,
+    "change": 28.1,
+    "change_pct": 0.78
   },
-  "updated": "2026-12-24 10:13",
+  "updated": "2026-12-25 10:07",
   "error": null
 }
