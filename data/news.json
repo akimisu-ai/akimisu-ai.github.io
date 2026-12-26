@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "'20억 로또' 디에이치 반포124 내달 4일 청약",
-      "url": "https://n.news.naver.com/mnews/article/014/0005624481"
+      "title": "급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소",
+      "url": "https://n.news.naver.com/mnews/article/015/0005369660"
     },
     {
-      "title": "현대차, 자동차도 로봇도 선두에 선다...아틀라스로 ‘로봇리더십’ 각인",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782115"
+      "title": "\"1~2시간 거리 전주가 갈 수 없는 오지인가\"…국민연금 이사장, 지방이전 반대론 직격",
+      "url": "https://n.news.naver.com/mnews/article/014/0005624742"
     },
     {
-      "title": "“97만 교육가족 재산권 지킨다”…교직원공제회 노사 '강제 지방이전 반대' 한목소리",
-      "url": "https://n.news.naver.com/mnews/article/018/0006430779"
+      "title": "“인증샷 찍고 나면 손절?”…버터떡 10일·두쫀쿠 17일 ‘초단기전’ 유행",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782641"
     },
     {
-      "title": "“남에게는 실속 있게, 나에게는 아낌없이”…달라진 연말 선물 공식",
-      "url": "https://n.news.naver.com/mnews/article/081/0003712307"
+      "title": "5대 은행장 인선 마무리…내년 경영 과제는",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696591"
     },
     {
       "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/056/0012319920"
+      "url": "https://n.news.naver.com/mnews/article/437/0000527416"
     },
     {
-      "title": "주가 급락에 국내주식 비중 한시 확대 종료…국민연금 내년 최대 보유 한도 26.8% [시그널]",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696478"
+      "title": "與 ‘한은 세종 이전법’에 野 ‘이전 금지법’ 맞불",
+      "url": "https://n.news.naver.com/mnews/article/011/0004696505"
     },
     {
-      "title": "\"협동조합 주인, 정부 아냐\"…청와대 앞에 선 금융노조",
-      "url": "https://n.news.naver.com/mnews/article/079/0004223798"
+      "title": "사이버패키지보험 45% 급증…개인정보 의무보험은 뒷걸음",
+      "url": "https://n.news.naver.com/mnews/article/022/0004185936"
     },
     {
-      "title": "SK, 작년보다 2배 많은 400억 이웃사랑 성금",
-      "url": "https://n.news.naver.com/mnews/article/081/0003712254"
+      "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
+      "url": "https://n.news.naver.com/mnews/article/001/0016520737"
     },
     {
-      "title": "KB손보, 경영전략부문 신설… 보험 업무 전반에 AI 도입 확대",
-      "url": "https://n.news.naver.com/mnews/article/366/0001213960"
+      "title": "유럽 年 전기차 판매 첫 300만대 돌파…“전동화 가속”",
+      "url": "https://n.news.naver.com/mnews/article/016/0002741636"
     },
     {
-      "title": "밤 10시 직원 전원 소집…이해욱 DL 회장, 25일 만에 사과",
-      "url": "https://n.news.naver.com/mnews/article/015/0005369485"
+      "title": "관세청 세관신고 웹 해킹에 86만 명 개인정보 유출 추정…여권번호 일부도 포함",
+      "url": "https://n.news.naver.com/mnews/article/021/0002842583"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5246.43,
+      "change": 22.99,
+      "change_pct": 0.44
     },
     "kosdaq": {
-      "value": 740.53,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 737.23,
+      "change": -3.3,
+      "change_pct": -0.45
     },
     "nasdaq": {
       "value": 25187.15,
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1332.99,
-      "change": -3.26,
-      "change_pct": -0.24
+      "value": 1336.25,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   },
   "gold": {
     "price_usd": 3646.7,
-    "price_krw": 4861014,
+    "price_krw": 4872902,
     "change": 28.1,
     "change_pct": 0.78
   },
-  "updated": "2026-12-25 10:07",
+  "updated": "2026-12-26 09:57",
   "error": null
 }
