@@ -1,44 +1,44 @@
 {
   "news": [
     {
-      "title": "급등장때 빗장 풀었던 국민연금…하락장 길어지자 투자한도 축소",
-      "url": "https://n.news.naver.com/mnews/article/015/0005369660"
+      "title": "빚 1097조원 짊어진 자영업자…금리 0.25%p 오르면 이자 1.9조↑",
+      "url": "https://n.news.naver.com/mnews/article/029/0003066313"
     },
     {
-      "title": "\"1~2시간 거리 전주가 갈 수 없는 오지인가\"…국민연금 이사장, 지방이전 반대론 직격",
-      "url": "https://n.news.naver.com/mnews/article/014/0005624742"
+      "title": "\"세종에선 일 못하나\" vs \"중앙은행 독립성 문제\"…한은 이전 쟁점은",
+      "url": "https://n.news.naver.com/mnews/article/003/0014407102"
     },
     {
-      "title": "“인증샷 찍고 나면 손절?”…버터떡 10일·두쫀쿠 17일 ‘초단기전’ 유행",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782641"
+      "title": "예보 노조, 공공기관 지방이전 관련 공개토론회 요청",
+      "url": "https://n.news.naver.com/mnews/article/016/0002741829"
     },
     {
-      "title": "5대 은행장 인선 마무리…내년 경영 과제는",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696591"
+      "title": "부동산 자산 34억원 넘어야 상위 1%…6년 새 진입 기준 9.4억원 껑충",
+      "url": "https://n.news.naver.com/mnews/article/123/0002396961"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/437/0000527416"
+      "title": "전국 휘발유값 32주 연속 하락…서울은 1850원대",
+      "url": "https://n.news.naver.com/mnews/article/016/0002741750"
     },
     {
-      "title": "與 ‘한은 세종 이전법’에 野 ‘이전 금지법’ 맞불",
-      "url": "https://n.news.naver.com/mnews/article/011/0004696505"
+      "title": "물가 압박에 겨울 간식 ‘들썩’…호떡·핫도그·고구마 줄줄이 올랐다",
+      "url": "https://n.news.naver.com/mnews/article/029/0003066260"
     },
     {
-      "title": "사이버패키지보험 45% 급증…개인정보 의무보험은 뒷걸음",
-      "url": "https://n.news.naver.com/mnews/article/022/0004185936"
+      "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
+      "url": "https://n.news.naver.com/mnews/article/015/0005370044"
     },
     {
-      "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
-      "url": "https://n.news.naver.com/mnews/article/001/0016520737"
+      "title": "“아낸 몰라요” 레버리지로 전세금 4000 날린 직장인의 고백",
+      "url": "https://n.news.naver.com/mnews/article/021/0002842657"
     },
     {
-      "title": "유럽 年 전기차 판매 첫 300만대 돌파…“전동화 가속”",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741636"
+      "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782867"
     },
     {
-      "title": "관세청 세관신고 웹 해킹에 86만 명 개인정보 유출 추정…여권번호 일부도 포함",
-      "url": "https://n.news.naver.com/mnews/article/021/0002842583"
+      "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
+      "url": "https://n.news.naver.com/mnews/article/009/0005782900"
     }
   ],
   "stocks": {
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1336.25,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 1332.78,
+      "change": -3.47,
+      "change_pct": -0.26
     }
   },
   "gold": {
     "price_usd": 3646.7,
-    "price_krw": 4872902,
+    "price_krw": 4860248,
     "change": 28.1,
     "change_pct": 0.78
   },
-  "updated": "2026-12-26 09:57",
+  "updated": "2026-12-27 09:24",
   "error": null
 }
