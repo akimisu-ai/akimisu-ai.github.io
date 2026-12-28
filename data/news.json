@@ -1,56 +1,56 @@
 {
   "news": [
     {
-      "title": "빚 1097조원 짊어진 자영업자…금리 0.25%p 오르면 이자 1.9조↑",
-      "url": "https://n.news.naver.com/mnews/article/029/0003066313"
+      "title": "KB금융, 생산적금융 25조 공급…이재근 \"‘세상 바꾸는 금융’ 충실 수행\"",
+      "url": "https://n.news.naver.com/mnews/article/029/0003066316"
     },
     {
-      "title": "\"세종에선 일 못하나\" vs \"중앙은행 독립성 문제\"…한은 이전 쟁점은",
-      "url": "https://n.news.naver.com/mnews/article/003/0014407102"
+      "title": "1970년 이후 출생한 오너, 회장·부회장 첫 100명 돌파",
+      "url": "https://n.news.naver.com/mnews/article/023/0004017732"
     },
     {
-      "title": "예보 노조, 공공기관 지방이전 관련 공개토론회 요청",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741829"
+      "title": "한은, 국회 상대로 총력전…금융권 지방이전 반발 거세진다",
+      "url": "https://n.news.naver.com/mnews/article/079/0004224258"
     },
     {
-      "title": "부동산 자산 34억원 넘어야 상위 1%…6년 새 진입 기준 9.4억원 껑충",
-      "url": "https://n.news.naver.com/mnews/article/123/0002396961"
+      "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
+      "url": "https://n.news.naver.com/mnews/article/032/0003491581"
     },
     {
-      "title": "전국 휘발유값 32주 연속 하락…서울은 1850원대",
-      "url": "https://n.news.naver.com/mnews/article/016/0002741750"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/055/0001413369"
     },
     {
-      "title": "물가 압박에 겨울 간식 ‘들썩’…호떡·핫도그·고구마 줄줄이 올랐다",
-      "url": "https://n.news.naver.com/mnews/article/029/0003066260"
+      "title": "삼성 TV 수장 이원진 “에이전틱 AI, TV 역사의 중대 전환점”",
+      "url": "https://n.news.naver.com/mnews/article/018/0006431441"
     },
     {
       "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
       "url": "https://n.news.naver.com/mnews/article/015/0005370044"
     },
     {
-      "title": "“아낸 몰라요” 레버리지로 전세금 4000 날린 직장인의 고백",
-      "url": "https://n.news.naver.com/mnews/article/021/0002842657"
+      "title": "“자만할 때 아니다” 이은 JY 메시지 주목…새해 첫 주말 삼성 사장단 만찬",
+      "url": "https://n.news.naver.com/mnews/article/005/0001893644"
     },
     {
-      "title": "“산타가 코스닥에 찾아올까”…20년 중 17번 코스피 앞섰다는데",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782867"
+      "title": "국민연금 매도 폭탄 터질까 걱정했는데…증권가 '반전 전망'",
+      "url": "https://n.news.naver.com/mnews/article/015/0005370282"
     },
     {
-      "title": "“새해에는 제발 돌아와라”…코스피 외국인 비중 8개월 만에 최저",
-      "url": "https://n.news.naver.com/mnews/article/009/0005782900"
+      "title": "벤처기업 매출 251조, 삼성·현대차 다음…고용은 4대 그룹 합계 넘어",
+      "url": "https://n.news.naver.com/mnews/article/421/0009366228"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5246.43,
-      "change": 22.99,
-      "change_pct": 0.44
+      "value": 5190.39,
+      "change": -56.04,
+      "change_pct": -1.07
     },
     "kosdaq": {
-      "value": 737.23,
-      "change": -3.3,
-      "change_pct": -0.45
+      "value": 736.88,
+      "change": -0.35,
+      "change_pct": -0.05
     },
     "nasdaq": {
       "value": 25187.15,
@@ -58,17 +58,17 @@
       "change_pct": 0.63
     },
     "usdkrw": {
-      "value": 1332.78,
-      "change": -3.47,
-      "change_pct": -0.26
+      "value": 1335.38,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   },
   "gold": {
-    "price_usd": 3646.7,
-    "price_krw": 4860248,
-    "change": 28.1,
-    "change_pct": 0.78
+    "price_usd": 3633.3,
+    "price_krw": 4851836,
+    "change": -13.4,
+    "change_pct": -0.37
   },
-  "updated": "2026-12-27 09:24",
+  "updated": "2026-12-28 09:42",
   "error": null
 }
