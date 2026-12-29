@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "KB금융, 생산적금융 25조 공급…이재근 \"‘세상 바꾸는 금융’ 충실 수행\"",
-      "url": "https://n.news.naver.com/mnews/article/029/0003066316"
+      "title": "한화시스템, 유·무인 복합체계 이끌 '자율전투 AI' 개발 착수",
+      "url": "https://n.news.naver.com/mnews/article/421/0009369401"
     },
     {
-      "title": "1970년 이후 출생한 오너, 회장·부회장 첫 100명 돌파",
-      "url": "https://n.news.naver.com/mnews/article/023/0004017732"
+      "title": "최태원 대한상의 회장 “수출 1조달러 성과, 기술과 사람에 재투자”",
+      "url": "https://n.news.naver.com/mnews/article/018/0006432194"
     },
     {
-      "title": "한은, 국회 상대로 총력전…금융권 지방이전 반발 거세진다",
-      "url": "https://n.news.naver.com/mnews/article/079/0004224258"
+      "title": "“여기에 이런 옷도 있었어?”…젊은 고객 끌어모은 비결이",
+      "url": "https://n.news.naver.com/mnews/article/009/0005783980"
     },
     {
-      "title": "투썸플레이스 전·현직 임직원 정보 유출…주민번호·급여 포함",
-      "url": "https://n.news.naver.com/mnews/article/032/0003491581"
+      "title": "주담대 금리 7개월 만에 하락…가계대출 금리는 연 5.11%로 상승",
+      "url": "https://n.news.naver.com/mnews/article/011/0004697515"
     },
     {
-      "title": "동영상뉴스",
-      "url": "https://n.news.naver.com/mnews/article/055/0001413369"
+      "title": "양산도시철도 31일 개통…양산 북정↔노포 단 25분",
+      "url": "https://n.news.naver.com/mnews/article/003/0014411798"
     },
     {
-      "title": "삼성 TV 수장 이원진 “에이전틱 AI, TV 역사의 중대 전환점”",
-      "url": "https://n.news.naver.com/mnews/article/018/0006431441"
+      "title": "충북도, 내년 소상공인육성자금 확대…2000억→2500억",
+      "url": "https://n.news.naver.com/mnews/article/421/0009367730"
     },
     {
-      "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
-      "url": "https://n.news.naver.com/mnews/article/015/0005370044"
+      "title": "국민성장펀드 첫해 34조7000억원… 대기업엔 저금리 대출, 중소·중견엔 직접투자",
+      "url": "https://n.news.naver.com/mnews/article/023/0004018072"
     },
     {
-      "title": "“자만할 때 아니다” 이은 JY 메시지 주목…새해 첫 주말 삼성 사장단 만찬",
-      "url": "https://n.news.naver.com/mnews/article/005/0001893644"
+      "title": "한은 '보복성 이전' 의혹에 정부 \"수사 의뢰\" 예고… 노조는 \"국정조사\" 맞불",
+      "url": "https://n.news.naver.com/mnews/article/469/0000974037"
     },
     {
-      "title": "국민연금 매도 폭탄 터질까 걱정했는데…증권가 '반전 전망'",
-      "url": "https://n.news.naver.com/mnews/article/015/0005370282"
+      "title": "'붉은 양의 해'가 온다… 양띠 중 최고 주식 부자는?",
+      "url": "https://n.news.naver.com/mnews/article/469/0000974164"
     },
     {
-      "title": "벤처기업 매출 251조, 삼성·현대차 다음…고용은 4대 그룹 합계 넘어",
-      "url": "https://n.news.naver.com/mnews/article/421/0009366228"
+      "title": "올해 코스닥 신규 상장 12년 만에 최저…시장 변동성 탓",
+      "url": "https://n.news.naver.com/mnews/article/422/0000940765"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5190.39,
-      "change": -56.04,
-      "change_pct": -1.07
+      "value": 5217.14,
+      "change": 78.05,
+      "change_pct": 1.52
     },
     "kosdaq": {
-      "value": 736.88,
-      "change": -0.35,
-      "change_pct": -0.05
+      "value": 751.32,
+      "change": 13.62,
+      "change_pct": 1.85
     },
     "nasdaq": {
-      "value": 25187.15,
-      "change": 158.19,
-      "change_pct": 0.63
+      "value": 25090.63,
+      "change": -96.52,
+      "change_pct": -0.38
     },
     "usdkrw": {
-      "value": 1335.38,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 1334.7,
+      "change": 1.45,
+      "change_pct": 0.11
     }
   },
   "gold": {
-    "price_usd": 3633.3,
-    "price_krw": 4851836,
-    "change": -13.4,
-    "change_pct": -0.37
+    "price_usd": 3621.4,
+    "price_krw": 4833482,
+    "change": 0.0,
+    "change_pct": 0.0
   },
-  "updated": "2026-12-28 09:42",
+  "updated": "2026-12-29 12:29",
   "error": null
 }
