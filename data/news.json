@@ -1,74 +1,74 @@
 {
   "news": [
     {
-      "title": "한화시스템, 유·무인 복합체계 이끌 '자율전투 AI' 개발 착수",
-      "url": "https://n.news.naver.com/mnews/article/421/0009369401"
+      "title": "반도체 호황에도 기업 체감경기 악화…2년 만에 최대폭 하락",
+      "url": "https://n.news.naver.com/mnews/article/437/0000527905"
     },
     {
-      "title": "최태원 대한상의 회장 “수출 1조달러 성과, 기술과 사람에 재투자”",
-      "url": "https://n.news.naver.com/mnews/article/018/0006432194"
+      "title": "역세권 노후지역에 용적률 500%⋯ 서울시, 민간도심복합개발 운영기준 마련",
+      "url": "https://n.news.naver.com/mnews/article/366/0001214760"
     },
     {
-      "title": "“여기에 이런 옷도 있었어?”…젊은 고객 끌어모은 비결이",
-      "url": "https://n.news.naver.com/mnews/article/009/0005783980"
+      "title": "신한은행 성과급 '350%+α' 타결…노조 \"사실상 520% 수준\"",
+      "url": "https://n.news.naver.com/mnews/article/421/0009371001"
     },
     {
-      "title": "주담대 금리 7개월 만에 하락…가계대출 금리는 연 5.11%로 상승",
-      "url": "https://n.news.naver.com/mnews/article/011/0004697515"
+      "title": "데이터처 “한국경제 사이클 2022년 9월 정점···이후 하강 추세”",
+      "url": "https://n.news.naver.com/mnews/article/032/0003492094"
     },
     {
-      "title": "양산도시철도 31일 개통…양산 북정↔노포 단 25분",
-      "url": "https://n.news.naver.com/mnews/article/003/0014411798"
+      "title": "지방 이전 막으려 정당 가입 독려한 산은 노조 “여야 안 가리고 자발적 참여”",
+      "url": "https://n.news.naver.com/mnews/article/032/0003492070"
     },
     {
-      "title": "충북도, 내년 소상공인육성자금 확대…2000억→2500억",
-      "url": "https://n.news.naver.com/mnews/article/421/0009367730"
+      "title": "삼성전자 -29%, 하이닉스 -37%…목표주가 확 떨어뜨렸다 [오늘 나온 보고서]",
+      "url": "https://n.news.naver.com/mnews/article/009/0005784524"
     },
     {
-      "title": "국민성장펀드 첫해 34조7000억원… 대기업엔 저금리 대출, 중소·중견엔 직접투자",
-      "url": "https://n.news.naver.com/mnews/article/023/0004018072"
+      "title": "현대차·기아, 美 50개주·워싱턴DC와 ‘엔진결함’ 1000억원에 합의…“현지 고객 지원 차원”",
+      "url": "https://n.news.naver.com/mnews/article/016/0002743168"
     },
     {
-      "title": "한은 '보복성 이전' 의혹에 정부 \"수사 의뢰\" 예고… 노조는 \"국정조사\" 맞불",
-      "url": "https://n.news.naver.com/mnews/article/469/0000974037"
+      "title": "근로소득세 4년 만에 낮춘다... 연 10만원가량 혜택 볼 듯",
+      "url": "https://n.news.naver.com/mnews/article/023/0004018123"
     },
     {
-      "title": "'붉은 양의 해'가 온다… 양띠 중 최고 주식 부자는?",
-      "url": "https://n.news.naver.com/mnews/article/469/0000974164"
+      "title": "농협손보 대표에 김철회 부사장 내정…영업·상호금융 전문가",
+      "url": "https://n.news.naver.com/mnews/article/003/0014414034"
     },
     {
-      "title": "올해 코스닥 신규 상장 12년 만에 최저…시장 변동성 탓",
-      "url": "https://n.news.naver.com/mnews/article/422/0000940765"
+      "title": "NH아문디운용, 신용인 대표이사 선임…금융 마케팅 전문가",
+      "url": "https://n.news.naver.com/mnews/article/015/0005371280"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": 5217.14,
-      "change": 78.05,
-      "change_pct": 1.52
+      "value": 5155.95,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "kosdaq": {
-      "value": 751.32,
-      "change": 13.62,
-      "change_pct": 1.85
+      "value": 767.9,
+      "change": 0.0,
+      "change_pct": 0.0
     },
     "nasdaq": {
-      "value": 25090.63,
-      "change": -96.52,
-      "change_pct": -0.38
+      "value": 24936.33,
+      "change": -154.3,
+      "change_pct": -0.61
     },
     "usdkrw": {
-      "value": 1334.7,
-      "change": 1.45,
-      "change_pct": 0.11
+      "value": 1336.28,
+      "change": -0.86,
+      "change_pct": -0.06
     }
   },
   "gold": {
-    "price_usd": 3621.4,
-    "price_krw": 4833482,
-    "change": 0.0,
-    "change_pct": 0.0
+    "price_usd": 3559.7,
+    "price_krw": 4756755,
+    "change": -43.4,
+    "change_pct": -1.2
   },
-  "updated": "2026-12-29 12:29",
+  "updated": "2026-12-30 10:47",
   "error": null
 }
