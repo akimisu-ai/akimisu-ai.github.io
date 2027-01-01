@@ -1,66 +1,66 @@
 {
   "news": [
     {
-      "title": "공정위, 네이버-두나무 결합 불허…\"조건 달아도 경쟁제한 못 막아\"",
-      "url": "https://n.news.naver.com/mnews/article/448/0000660646"
+      "title": "산타 없이 끝난 2026년 뉴욕 증시, 연말 최종 거래일 기준 30년 만에 최저로 하락 마감",
+      "url": "https://n.news.naver.com/mnews/article/052/0002454737"
     },
     {
-      "title": "尹정부 때 YTN 민영화, 李정부 방미통위 ‘직권 취소’…사측 “법적 대응” 반발",
-      "url": "https://n.news.naver.com/mnews/article/029/0003067144"
+      "title": "조합원당 재초환 '2.2억원' 반포현대…서초구, 감액 방안 검토",
+      "url": "https://n.news.naver.com/mnews/article/003/0014416533"
     },
     {
-      "title": "경북 12월 소비자물가 3.1% 상승…9개월 연속 3%대",
-      "url": "https://n.news.naver.com/mnews/article/003/0014416719"
+      "title": "홍지선 국토부 장관 \"올해 주택공급 전격전…공적주택 21만8천가구 공급\"",
+      "url": "https://n.news.naver.com/mnews/article/243/0000107813"
     },
     {
-      "title": "아파트 다 짓고도 '텅텅'…'악성 미분양' 2300가구 쌓인 곳",
-      "url": "https://n.news.naver.com/mnews/article/015/0005371756"
+      "title": "올해 소비자물가 2.7% 상승…석유류 급등에 3년 만에 최대 상승",
+      "url": "https://n.news.naver.com/mnews/article/422/0000941417"
     },
     {
-      "title": "뉴욕증시 사흘 연속 하락…다우 1%↓, 5만선 밑으로(종합)",
-      "url": "https://n.news.naver.com/mnews/article/001/0016529079"
+      "title": "동영상뉴스",
+      "url": "https://n.news.naver.com/mnews/article/052/0002454492"
     },
     {
-      "title": "‘세계유산’ 문턱 넘은 태릉CC···6800가구 급물살",
-      "url": "https://n.news.naver.com/mnews/article/032/0003492312"
+      "title": "정용진, 마러라고서 트럼프 만난다",
+      "url": "https://n.news.naver.com/mnews/article/016/0002743884"
     },
     {
-      "title": "엔비디아 잡으려 칩값까지 빌려준다…브로드컴의 21조원 승부",
-      "url": "https://n.news.naver.com/mnews/article/015/0005371656"
+      "title": "삼전·닉스, 내년 '돈벼락' 맞는다는데…주가 전망은 '안갯속'",
+      "url": "https://n.news.naver.com/mnews/article/215/0001278142"
     },
     {
-      "title": "“서울보증보험 부산 이전 원점 재검토하라”…노조, 이틀째 청와대 앞 집회",
-      "url": "https://n.news.naver.com/mnews/article/138/0002253856"
+      "title": "비트코인, 공식 깨고 사상 첫 2년 연속 하락…\"절망의 구렁텅이\"",
+      "url": "https://n.news.naver.com/mnews/article/001/0016529569"
     },
     {
-      "title": "\"매일 1명씩 시그니엘 숙박권 쏜다\"…롯데홈쇼핑, 순금·건강·굿즈 집중 편성",
-      "url": "https://n.news.naver.com/mnews/article/277/0005862865"
+      "title": "“드디어 대출 숨통 트이나요”...새해 은행 대출 문턱 낮아진다",
+      "url": "https://n.news.naver.com/mnews/article/024/0000110726"
     },
     {
-      "title": "HS효성, ‘올해의 HS효성인’에 베트남법인 이은배 PL",
-      "url": "https://n.news.naver.com/mnews/article/016/0002743767"
+      "title": "휘발유값 1780원대 하락 전망 … 소비자 체감까진 2~3주 걸릴듯",
+      "url": "https://n.news.naver.com/mnews/article/009/0005785502"
     }
   ],
   "stocks": {
     "kospi": {
-      "value": NaN,
-      "change": NaN,
-      "change_pct": NaN
+      "value": 5177.8,
+      "change": -60.64,
+      "change_pct": -1.16
     },
     "kosdaq": {
-      "value": 761.8,
-      "change": 0.0,
-      "change_pct": 0.0
+      "value": 779.11,
+      "change": 17.31,
+      "change_pct": 2.27
     },
     "nasdaq": {
-      "value": 24729.82,
-      "change": -206.51,
-      "change_pct": -0.83
+      "value": 24493.17,
+      "change": -236.65,
+      "change_pct": -0.96
     },
     "usdkrw": {
-      "value": 1331.74,
-      "change": 1.19,
-      "change_pct": 0.09
+      "value": 1333.61,
+      "change": 0.0,
+      "change_pct": 0.0
     }
   },
   "gold": {
@@ -69,6 +69,6 @@
     "change": -43.4,
     "change_pct": -1.2
   },
-  "updated": "2026-12-31 10:31",
+  "updated": "2027-01-01 10:48",
   "error": null
 }
